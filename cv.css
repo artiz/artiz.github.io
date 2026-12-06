@@ -49,9 +49,11 @@ img {
     box-sizing: border-box;
 }
 
-/* keep the date <-> company two-column rows from breaking across pages */
+/* keep the date <-> company two-column rows from breaking across pages,
+   and never leave a role header alone at the bottom of a page */
 div[style*="flex"] {
     page-break-inside: avoid;
+    page-break-after: avoid;
 }
 
 ul {
@@ -89,4 +91,11 @@ li::marker {
 /* section headings that are links (Experience) look like the others */
 h3 a {
     color: inherit;
+}
+
+/* certifications: short one-liners, two columns save vertical space (PDF only) */
+h3#certifications + ul,
+h3#zertifikate + ul {
+    columns: 2;
+    column-gap: 1.2em;
 }
