@@ -28,16 +28,30 @@ Wien ¤ Österreich <br/>
 </div>
 </div>
 
-Principal Consultant und praxisorientierter Softwarearchitekt mit über 15 Jahren Erfahrung in der Konzeption und durchgängigen Umsetzung skalierbarer, cloud-nativer Systeme. Ich verantworte Architektur und Engineering für **KI/LLM-gestützte Anwendungen**, **verteilte ereignisgesteuerte Plattformen** und **Full-Stack-Webprodukte** und übersetze Geschäftsziele in widerstandsfähige, gut steuerbare Lösungen. Schwerpunkte: Azure-native KI- und Agentenarchitektur (Azure AI Foundry, LLM-Agenten, RAG und Wissenszugriff, Human-in-the-Loop-Workflows, Evaluation und Observability, MCP), Enterprise-Solution- und Microservices-Architektur, Infrastructure as Code und Platform Engineering (Terraform, Kubernetes, CI/CD, Managed Identity und RBAC), Cloud-Infrastruktur (Azure, AWS, GCP) sowie Echtzeit-Datenströme (Kafka, Flink). Ich verbinde technische Führung mit umfassender Liefererfahrung — Mentoring von Teams, Etablierung von Engineering-Best-Practices und die Bereitstellung skalierbarer Produktionssysteme.
+Principal Consultant und praxisorientierter Softwarearchitekt mit über 20 Jahren Erfahrung in der Konzeption und durchgängigen Umsetzung skalierbarer, cloud-nativer Systeme. Ich verantworte Architektur und Engineering für **KI/LLM-gestützte Anwendungen**, **verteilte ereignisgesteuerte Plattformen** und **Full-Stack-Webprodukte** und übersetze Geschäftsziele in widerstandsfähige, gut steuerbare Lösungen. Schwerpunkte: Azure-native KI- und Agentenarchitektur (Azure AI Foundry, LLM-Agenten, RAG und Wissenszugriff, Human-in-the-Loop-Workflows, Evaluation und Observability, MCP), Enterprise-Solution- und Microservices-Architektur, Infrastructure as Code und Platform Engineering (Terraform, Kubernetes, CI/CD, Managed Identity und RBAC), Cloud-Infrastruktur (Azure, AWS, GCP) sowie Echtzeit-Datenströme (Kafka, Flink). Ich verbinde technische Führung mit umfassender Liefererfahrung — Mentoring von Teams, Etablierung von Engineering-Best-Practices und die Bereitstellung skalierbarer Produktionssysteme.
 
-### Open-Source-Projekte
+### Open-Source- und Nebenprojekte
 - **[docling.rs](https://github.com/docling-project/docling.rs)** — Performante Rust-Neuimplementierung von Python Docling, aufgenommen in das offizielle Docling-Projekt, die über 30 Dokumentformate (PDF, DOCX, PPTX, XLSX, HTML, EPUB, Bilder, Audio) in eine einheitliche `DoclingDocument`-Struktur für KI/RAG-Pipelines umwandelt. Reiner Rust-PDF-Parser mit ONNX-Layout/TableFormer/OCR-Stack sowie Node.js/TypeScript-Bindings und LangChain-Integration.
 - **[KateChat](https://github.com/artiz/kate-chat)** — Selbst-gehostete Multi-Provider-LLM-Chat-Plattform (offene ChatGPT-Alternative). React/TypeScript-Frontend mit Node.js- und Rust-Backend; integriert AWS Bedrock, OpenAI und Yandex AI mit RAG (Docling), MCP, In-Browser-Python (Pyodide) und Bildgenerierung. GraphQL-API, WebSocket-Subscriptions, PostgreSQL/Redis.
 - **[AZ Budget](https://github.com/artiz/az-budget)** — Android-App für das Haushaltsbudget mit einer Excel-Jahresdatei im Cloud-Ordner des Nutzers als Datenbank. Flutter-App mit Rust-Kern: Beleg-OCR auf dem Gerät mit docling.rs, Import von Kontoauszügen über OpenAI Structured Outputs und ein xlsx-Patcher, der Formeln und Diagramme erhält. Verfügbar bei [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
+- **Wettbewerb Zeitreihenprognose** — GRU-Sequenzmodell in PyTorch auf ~250 Mio. Zeilen Orderbuch-Daten (Parquet), zustandsbehaftete zeilenweise Inferenz; Finale Platz 75 von 1.448.
 
 ### [Erfahrung](FullExperience.md)
 <div style="display: flex; flex-direction: row; justify-content: space-between">
-<div>08.2022 - Heute<br/><strong>Principal Consultant, KI/DevOps/FullStack Softwareentwickler</strong></div>
+<div>11.2026 - Heute<br/><strong>Freiberuflicher Software Architect / AI Engineer</strong></div>
+<div>
+Selbstständig (eigenes Unternehmen)  <i>Wien, Österreich</i>
+</div>
+</div>
+
+**Java Backend Entwickler & Architekt** ¤ *Subsystem für verteiltes Auftragsmanagement (DOM), E-Commerce/Logistik* ¤ 11.2026-Heute
+
+* Festpreis-Unterauftrag: Architektur und Umsetzung eines Auftragsmanagement-Subsystems, das Bezugsquelle, Lieferzusage und Fulfillment-Kosten bestimmt — Java 21 ohne Spring Boot, PostgreSQL, Kafka mit Transactional Outbox, Redis, idempotente Verarbeitung und Durable Timers, OpenAPI/AsyncAPI-Verträge mit Nachbarsystemen, JUnit 5 und Testcontainers; KI-gestützte Umsetzung mit Claude Code.
+
+---
+
+<div style="display: flex; flex-direction: row; justify-content: space-between">
+<div>08.2022 - 12.2026<br/><strong>Principal Consultant, KI/DevOps/FullStack Softwareentwickler</strong></div>
 <div>
 <a href="https://www.reply.com/machine-learning-reply/de">Machine Learning Reply</a>  <i>Wien, Österreich</i>
 </div>
@@ -45,7 +59,7 @@ Principal Consultant und praxisorientierter Softwarearchitekt mit über 15 Jahre
 
 *Stack*: Node.js, React, Next.js • Java, Quarkus, Flyway • Python, PydanticAI • PostgreSQL, Cosmos DB, Redis • Apache Kafka, Flink, Confluent, Databricks • Azure AI Foundry/OpenAI, AWS Bedrock, LangChain, Langfuse, RAG, MCP, A2A • Terraform, Terragrunt, Kubernetes, Helm, Argo CD, Azure DevOps • Prometheus, Grafana • AWS, Azure
 
-**Senior Java Entwickler/DevOps** ¤ *Plattform für einheitliches Fahrzeugdaten-Streaming* ¤ 06.2024-Heute
+**Senior Java Entwickler/DevOps** ¤ *Plattform für einheitliches Fahrzeugdaten-Streaming* ¤ 06.2024-12.2026
 
 * Entwurf und Implementierung der Quarkus-Plattformdienste — Management API für Schemata, Datenbestellungen, Pipelines und Provisionierung, Deployment Service für Kafka-Topics, ACLs und Identity Pools auf Confluent — integriert mit Schema Registry und den Legacy-Fahrzeugdatendiensten des Kunden; nachgelagert konsumiert **Databricks** die Datenströme als **Apache-Iceberg**-Tabellen.
 * Verantwortung für die Flink-Schicht: Pipeline-Persistenz mit Auto-Restart fehlgeschlagener Jobs, Redis-gestützter Regel-Cache und Tooling für massenhafte Migration/Aktualisierung von Flink-Pipelines; Auslieferung mit **Argo CD/Helm/Cilium/Kyverno**, Monitoring mit **Prometheus und Grafana**.
@@ -53,6 +67,7 @@ Principal Consultant und praxisorientierter Softwarearchitekt mit über 15 Jahre
 * Weniger Last und Kosten am Gateway: externe Autorisierungsprüfung gesteuert — **~5 Mio. überflüssige Aufrufe pro 12 h** eingespart; Kapazitätsgrenze von API Management analysiert und gemeinsamen Redis-Cache mit **99 % Trefferquote beim Token-Cache** eingeführt.
 * Umzug auf die neue Kubernetes-Plattform des Kunden: Cilium-Policies, Kyverno-konforme Ressourcen, Checkpoint-Speicher und CI-Service-Principals als Code; Argo-CD-Applikationen; Flink-Jobs per Massen-Upgrade auf **Flink 2.3** und Umstellung auf Managed Identity.
 * Betrieb und Qualität: Root-Cause-Analysen von Produktionsvorfällen geleitet und Fixes mit Regressionstests ausgeliefert; Unit- und Integrationstests mit **Testcontainers** und **WireMock** hinter Coverage-Gates; Einhaltung von Security-Scans (BlackDuck, ORT) und **NIST-8000**-Sicherheitsanforderungen mit generierter Confluence-Dokumentation; Tooling für Consumer-Lag, Flink-Job-Zustand und Topic-Partitionen.
+* Großen Teil der rund 60 kundenseitigen API-Endpunkte umgesetzt (etwa ein Viertel persönlich), dazu CI/CD-Pipelines und Helm-Charts; Second- und Third-Level-Support, TLS-Zertifikate, Migration auf TLS 1.2 und Vorbereitung auf TLS 1.3; Mentoring von Junior- und Mid-Level-Entwicklern.
 
 **Solution Architect/AI Engineer** ¤ *Self-Service-Plattform für agentische KI* ¤ 01.2026-09.2026
 
@@ -79,7 +94,6 @@ Principal Consultant und praxisorientierter Softwarearchitekt mit über 15 Jahre
 * Robuste CI/CD-Plattform mit integrierten Unit- und e2e-Tests (Playwright) und Feature-Umgebungen.
 * Nahtlose Authentifizierung und **rollenbasierte Autorisierung (RBAC)** gegen AWS Cognito.
 * Pluggable KI-Modell-Unterstützung (AWS Bedrock, OpenAI) mit **RAG**, Bildverarbeitung und Code-Interpretation; kollaborative Chats, Arbeitsbereiche und Dokumente auf Basis von WebSockets und WebRTC.
-* Performance-Tests und Code-Qualitäts-Reviews für eine schnelle, sichere und robuste Anwendung.
 
 **DevOps Engineer/Senior Entwickler** ¤ *Online Sales Forecasting Tool* ¤ 01.2024-06.2024
 
@@ -124,9 +138,6 @@ Teilnahme an 20+ Projekten, darunter NLP- und Textmining-Tool Intellexer.
 
 * **Crowdfunding-Software** — B2B-Plattform für lokale Unternehmen mit Integration des [Dwolla](https://www.dwolla.com/) Zahlungssystems: Architektur von Web-Client und Admin-App, CI (Bitbucket Pipelines, AWS CloudFormation) und ein Node.js-Worker für Geldtransfers, Zinsberechnung und Finanzprüfung.
 * **Medizin: DICOM/ECG-Parsing und -Analyse** — universeller ECG-Datenlader anstelle duplizierter Formatimplementierungen (Physionet, EFS, ISHNE, HL7), Canvas-basierter Web-Client für DICOM-Bilder (Zoom, WL-Transformation, Messung) und ein Tool zur Klinik-Personalsynchronisation mit ASP.NET MVC/SignalR.
-* **Online-360°-Videoplayer/-Editor** — interaktive Videopräsentationen mit 360°/VR-Unterstützung: Architektur der Web- und Mobile-App, eigene Angular-Player-Komponente und eine Video-Streaming-Plattform auf Amazon S3/CloudFront.
-* **Microsoft-Exchange-Integration** — Produkte zur E-Mail-Archivierung und -Verarbeitung rund um MS Exchange, Outlook und Veritas Enterprise Vault: ein Enterprise-Vault-Filter in C# und C++14/COM, der geparste Nachrichten an ActiveMQ weiterleitet, sowie ein optimierter Compound-File-Reader/-Writer in .NET.
-* **Plattformübergreifende Cordova-Apps** — Offline-First-Apps mit 10–20 MB JSON auf dem Gerät über einen eigenen asynchronen Cache im iOS-Dateisystem; modulare REST-API mit Redis-Caching im Backend.
 
 ---
 
@@ -162,17 +173,19 @@ Belarusian National Technical University  <i>Minsk, Belarus</i>
 Rechnergestütztes Modellierungssystem zur Simulation realer Industrieroboter und ihrer Umgebung: Roboterkinematik, Kollisionsdetektion und analytische Programmierung. Dozent an der BNTU (Grundlagen der Computernetzwerke, Mathematische Grundlagen der Roboterprogrammierung).
 
 ### Fähigkeiten
-- **JavaScript Full Stack**: (2002-heute) TypeScript, React/redux, Angular, Node.js, Express, Next.js, REST/GraphQL
+- **JavaScript Full Stack**: (2002-heute) TypeScript, React/redux, Angular (NgRx, Signals), Node.js, Express, Next.js, REST/GraphQL
 - **DevOps**: (2015-heute) Docker, Terraform, Kubernetes, AWS, Azure, GCP, Gitlab
-- **Python**: (2008-heute) Django, Flask, FastAPI, SQLAlchemy, Celery, NumPy, Pandas, Pytorch, scikit-learn
-- **Java**: (2004-heute) Java 1.3/21, JBoss, Tomcat, Spring Framework, Spring Boot, Quarkus, Gradle
+- **KI/LLM**: Azure OpenAI, Azure AI Foundry, AWS Bedrock, PydanticAI, LangChain, LangGraph, Microsoft Agent Framework, MCP, A2A, RAG, LLM-as-a-Judge, Langfuse, LoRA-Fine-Tuning, n8n
+- **Python**: (2008-heute) Django, Flask, Werkzeug, FastAPI, SQLAlchemy, Celery, NumPy, Pandas, Pytorch, scikit-learn
+- **Java**: (2004-heute, insgesamt über 10 Jahre, seit 2022 durchgehend) Java 1.3/21, JBoss, Tomcat, Spring Framework, Spring Boot, Quarkus, Gradle
+- **.NET/C#**: (2002-2018, wieder 2026) ASP.NET MVC, Web API, SignalR; .NET 10 mit Microsoft Agent Framework
 - Durchführung von 500+ technischen Interviews in JavaScript, DevOps, Java, .NET und Golang
 
 ### Ausbildung  
 Belarusian National Technical University | Minsk, Belarus  *1997-2002* | Informatik, Robotik
 
 ### Zertifikate
-* 06.2026: [Microsoft AI & ML Engineering](https://www.coursera.org/account/accomplishments/specialization/IJO7N1ZRIVU1)
+* 06.2026: [Microsoft AI & ML Engineering](https://www.coursera.org/account/accomplishments/specialization/IJO7N1ZRIVU1), inkl. LoRA-Fine-Tuning von LLMs auf Azure
 * 01.2026: [AWS Generative AI Applications](https://coursera.org/share/23b43449064c4afbf75a5720870662bd)
 * 10.2025: [Confluent Certified Developer for Apache Kafka](https://certificates.confluent.io/edc46443-cd6d-4df4-b16b-cf93cbb12127)
 * 05.2024: HashiCorp Certified: [Terraform Associate (003)](https://www.credly.com/badges/557b7fc7-3b7d-4e0e-a3e9-3b2ae33e5ba2)
@@ -184,5 +197,5 @@ Belarusian National Technical University | Minsk, Belarus  *1997-2002* | Informa
 
 ### Sprachen & Arbeitsmarktzugang
 
-Russisch (Muttersprache) • Englisch (verhandlungssicher), IELTS 6.5, CEFR B2 • Deutsch (B2, ausreichend für den professionellen Berufsalltag)<br/>
+Russisch (Muttersprache) • Englisch (C1, verhandlungssicher) • Deutsch (B2, ausreichend für den professionellen Berufsalltag)<br/>
 Staatsbürgerschaft: Belarus • Rot-Weiß-Rot – Karte, gültig bis 07.2027 • Umstieg auf Daueraufenthalt geplant

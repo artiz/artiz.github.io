@@ -10,9 +10,9 @@ Vienna ¤ Austria
 * *JavaScript (Web, Full Stack)*: from 2002 and IE 5 till now
 * *DevOps*: Docker, Terraform, Kubernetes, AWS, Azure, GCP, Gitlab - from 2015 till now
 * *Python*: Django, Flask, SQLAlchemy, NumPy, nltk, scikit-learn, Pandas, Robot framework, FastAPI - from 2008 till now
-* *.NET*: from 2002 with ASP.NET Forms and Microsoft SharePoint to `MCSA: Web Applications` in 2016
+* *.NET*: from 2002 with ASP.NET Forms and Microsoft SharePoint to `MCSA: Web Applications` in 2016; .NET 10 with Microsoft Agent Framework in 2026
 * *C++*: from 2001 and Visual Studio 6/MFC till C++20 in 2018
-* *Java*: from Java 1.3 (2004) and Struts till Spring Boot/Quarkus now
+* *Java*: from Java 1.3 (2004) and Struts till Spring Boot/Quarkus now — 10+ years in total, continuously since 2022
 * Performed 500+ technical interviews in JavaScript, DevOps, .NET, and Golang
 
 ### Platforms/Technologies
@@ -40,7 +40,20 @@ Vienna ¤ Austria
 
 ## Experience
 
-### 08.2022 - Current
+### 11.2026 - Current
+
+_Freelance (own company), Vienna, Austria_
+
+Position: Freelance Software Architect / AI Engineer
+
+📦 *Distributed order management (DOM) subsystem, e-commerce/logistics – Java Backend Developer & Architect*
+
+Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUnit 5, Testcontainers, Docker, Claude Code
+
+* Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost, integrated with adjacent systems through versioned interface contracts.
+* Reliability by design: transactional outbox, idempotent processing and durable timers, so no deadline is lost or fired twice and outgoing messages survive broker outages.
+
+### 08.2022 - 12.2026
 
 [Machine Learning Reply](https://www.reply.com/machine-learning-reply/de/)
 
@@ -102,6 +115,7 @@ Operations and quality
 * Led root-cause analyses of production incidents (stale ArgoCD sync, Grafana token divergence after targeted Terraform applies, soft-deleted pipelines blocking data orders) and delivered fixes with regression tests.
 * Wrote unit and integration tests (Testcontainers, WireMock), stabilised flaky suites and maintained coverage gates; kept dependencies and container images compliant with security scans (BlackDuck, ORT, OSPO findings).
 * Built operational tooling: ADX consumer-lag checker, Flink job monitor, topic partition limiter, connection checker.
+* Implemented about a quarter of the ~60 customer-facing API endpoints and supported CI/CD pipelines, Helm charts and DevOps tasks; 2nd/3rd-level support, TLS certificate handling, migration to TLS 1.2 and preparation for TLS 1.3; mentored junior and mid-level developers.
 
 
 🧩 *Self-service agentic AI platform – Solution Architect/AI Engineer*
@@ -412,7 +426,7 @@ Also worked as teacher in the staff of BNTU and taught several IT-related course
 
 *06.2026*
 
-* Microsoft AI & ML Engineering ([Coursera](https://www.coursera.org/account/accomplishments/specialization/IJO7N1ZRIVU1)).
+* Microsoft AI & ML Engineering ([Coursera](https://www.coursera.org/account/accomplishments/specialization/IJO7N1ZRIVU1)), incl. LoRA fine-tuning of LLMs on Azure.
 
 *01.2026*
 
@@ -485,7 +499,7 @@ Credential ID: [7QJUMHP9B5UX](https://www.coursera.org/account/accomplishments/s
 
 ## Languages
 * 🇷🇺 Russian (native) 
-* 🇬🇧 English (full professional), IELTS 6.5, CEFR B2 
+* 🇬🇧 English (C1, full professional) 
 * 🇩🇪 German (B2, sufficient for professional day-to-day work) 
 
 ## Work Authorization
