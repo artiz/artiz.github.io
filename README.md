@@ -35,7 +35,6 @@ Principal consultant and hands-on software architect with 20+ years of experienc
 - **[docling.rs](https://github.com/docling-project/docling.rs)** — High-performance Rust reimplementation of Python Docling, adopted into the official Docling project; converts 30+ document formats (PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, audio) into a unified `DoclingDocument` for AI/RAG pipelines. Pure-Rust PDF parser with an ONNX layout/TableFormer/OCR stack, Node.js/TypeScript bindings and LangChain integration.
 - **[KateChat](https://github.com/artiz/kate-chat)** — Self-hosted, multi-provider LLM chat platform (open ChatGPT alternative). React/TypeScript frontend with Node.js and Rust backends; integrates AWS Bedrock, OpenAI, and Yandex AI with RAG (Docling), MCP, in-browser Python (Pyodide), and image generation. GraphQL API, WebSocket subscriptions, PostgreSQL/Redis, Docker.
 - **[AZ Budget](https://github.com/artiz/az-budget)** — Android household-budget app that keeps a yearly Excel workbook in the user's cloud folder (Google Drive, Dropbox) as its database. Flutter app with a Rust core: on-device receipt OCR with docling.rs, bank-statement import via OpenAI structured outputs, and an xlsx patcher that preserves formulas and charts. Available on [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
-- **Time-series prediction challenge** — GRU sequence model in PyTorch on ~250M rows of order-book data (Parquet), stateful row-by-row inference; finals rank 75 of 1,448.
 
 ### [Experience](FullExperience.md)
 <div style="display: flex; flex-direction: row; justify-content: space-between">
@@ -48,6 +47,10 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 **Java Backend Developer & Architect** ¤ *Distributed order management (DOM) subsystem, e-commerce/logistics* ¤ 11.2026-Current
 
 * Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost — Java 21 without Spring Boot, PostgreSQL, Kafka with transactional outbox, Redis, idempotent processing and durable timers, OpenAPI/AsyncAPI contracts with adjacent systems, JUnit 5 and Testcontainers; AI-assisted delivery with Claude Code.
+
+**ML Engineer** ¤ *Time-series prediction challenge*
+
+* GRU sequence model in PyTorch on ~250M rows of order-book data, stateful row-by-row inference; finals rank 75 of 1,448.
 
 ---
 

@@ -53,6 +53,12 @@ Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUn
 * Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost, integrated with adjacent systems through versioned interface contracts.
 * Reliability by design: transactional outbox, idempotent processing and durable timers, so no deadline is lost or fired twice and outgoing messages survive broker outages.
 
+📦 *Time-series prediction challenge – ML Engineer*
+
+Stack: Python, PyTorch, Parquet
+
+* GRU sequence model on ~250M rows of order-book data with stateful row-by-row inference; finals rank 75 of 1,448.
+
 ### 08.2022 - 12.2026
 
 [Machine Learning Reply](https://www.reply.com/machine-learning-reply/de/)

@@ -34,7 +34,6 @@ Principal Consultant und praxisorientierter Softwarearchitekt mit über 20 Jahre
 - **[docling.rs](https://github.com/docling-project/docling.rs)** — Performante Rust-Neuimplementierung von Python Docling, aufgenommen in das offizielle Docling-Projekt, die über 30 Dokumentformate (PDF, DOCX, PPTX, XLSX, HTML, EPUB, Bilder, Audio) in eine einheitliche `DoclingDocument`-Struktur für KI/RAG-Pipelines umwandelt. Reiner Rust-PDF-Parser mit ONNX-Layout/TableFormer/OCR-Stack sowie Node.js/TypeScript-Bindings und LangChain-Integration.
 - **[KateChat](https://github.com/artiz/kate-chat)** — Selbst-gehostete Multi-Provider-LLM-Chat-Plattform (offene ChatGPT-Alternative). React/TypeScript-Frontend mit Node.js- und Rust-Backend; integriert AWS Bedrock, OpenAI und Yandex AI mit RAG (Docling), MCP, In-Browser-Python (Pyodide) und Bildgenerierung. GraphQL-API, WebSocket-Subscriptions, PostgreSQL/Redis.
 - **[AZ Budget](https://github.com/artiz/az-budget)** — Android-App für das Haushaltsbudget mit einer Excel-Jahresdatei im Cloud-Ordner des Nutzers als Datenbank. Flutter-App mit Rust-Kern: Beleg-OCR auf dem Gerät mit docling.rs, Import von Kontoauszügen über OpenAI Structured Outputs und ein xlsx-Patcher, der Formeln und Diagramme erhält. Verfügbar bei [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
-- **Wettbewerb Zeitreihenprognose** — GRU-Sequenzmodell in PyTorch auf ~250 Mio. Zeilen Orderbuch-Daten (Parquet), zustandsbehaftete zeilenweise Inferenz; Finale Platz 75 von 1.448.
 
 ### [Erfahrung](FullExperience.md)
 <div style="display: flex; flex-direction: row; justify-content: space-between">
@@ -47,6 +46,10 @@ Selbstständig (eigenes Unternehmen)  <i>Wien, Österreich</i>
 **Java Backend Entwickler & Architekt** ¤ *Subsystem für verteiltes Auftragsmanagement (DOM), E-Commerce/Logistik* ¤ 11.2026-Heute
 
 * Festpreis-Unterauftrag: Architektur und Umsetzung eines Auftragsmanagement-Subsystems, das Bezugsquelle, Lieferzusage und Fulfillment-Kosten bestimmt — Java 21 ohne Spring Boot, PostgreSQL, Kafka mit Transactional Outbox, Redis, idempotente Verarbeitung und Durable Timers, OpenAPI/AsyncAPI-Verträge mit Nachbarsystemen, JUnit 5 und Testcontainers; KI-gestützte Umsetzung mit Claude Code.
+
+**ML Engineer** ¤ *Wettbewerb Zeitreihenprognose*
+
+* GRU-Sequenzmodell in PyTorch auf ~250 Mio. Zeilen Orderbuch-Daten, zustandsbehaftete zeilenweise Inferenz; Finale Platz 75 von 1.448.
 
 ---
 
