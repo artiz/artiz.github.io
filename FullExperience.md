@@ -52,6 +52,7 @@ Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUn
 
 * Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost, integrated with adjacent systems through versioned interface contracts.
 * Reliability by design: transactional outbox, idempotent processing and durable timers, so no deadline is lost or fired twice and outgoing messages survive broker outages.
+* Quote calculation and optimal route evaluation: a dynamic-programming algorithm returns the 3 best fulfilment options out of ~25M offers within 50 ms.
 
 📦 *Time-series prediction challenge – ML Engineer*
 
