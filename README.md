@@ -29,16 +29,34 @@ Vienna ¤ Austria <br/>
 </div>
 </div>
 
-Principal consultant and hands-on software architect with 15+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Azure-native AI and agent architecture (Azure AI Foundry, LLM agents, RAG and knowledge retrieval, human-in-the-loop workflows, evaluation and observability, MCP), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
+Principal consultant and hands-on software architect with 20+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Azure-native AI and agent architecture (Azure AI Foundry, LLM agents, RAG and knowledge retrieval, human-in-the-loop workflows, evaluation and observability, MCP), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
 
-### Open Source Projects
+### Open Source & Side Projects
 - **[docling.rs](https://github.com/docling-project/docling.rs)** — High-performance Rust reimplementation of Python Docling, adopted into the official Docling project; converts 30+ document formats (PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, audio) into a unified `DoclingDocument` for AI/RAG pipelines. Pure-Rust PDF parser with an ONNX layout/TableFormer/OCR stack, Node.js/TypeScript bindings and LangChain integration.
 - **[KateChat](https://github.com/artiz/kate-chat)** — Self-hosted, multi-provider LLM chat platform (open ChatGPT alternative). React/TypeScript frontend with Node.js and Rust backends; integrates AWS Bedrock, OpenAI, and Yandex AI with RAG (Docling), MCP, in-browser Python (Pyodide), and image generation. GraphQL API, WebSocket subscriptions, PostgreSQL/Redis, Docker.
 - **[AZ Budget](https://github.com/artiz/az-budget)** — Android household-budget app that keeps a yearly Excel workbook in the user's cloud folder (Google Drive, Dropbox) as its database. Flutter app with a Rust core: on-device receipt OCR with docling.rs, bank-statement import via OpenAI structured outputs, and an xlsx patcher that preserves formulas and charts. Available on [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
 
 ### [Experience](FullExperience.md)
 <div style="display: flex; flex-direction: row; justify-content: space-between">
-<div>08.2022 - Current<br/><strong>Principal Consultant, AI/DevOps/FullStack Software Developer</strong></div>
+<div>11.2026 - Current<br/><strong>Freelance Software Architect / AI Engineer</strong></div>
+<div>
+Self-employed (own company)  <i>Vienna, Austria</i>
+</div>
+</div>
+
+**Java Backend Developer & Architect** ¤ *Order management subsystem, e-commerce/logistics* ¤ 11.2026-Current
+
+* Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost — Java 21 without Spring Boot, PostgreSQL, Kafka with transactional outbox, Redis, idempotent processing and durable timers, OpenAPI/AsyncAPI contracts with adjacent systems, JUnit 5 and Testcontainers; AI-assisted delivery with Claude Code.
+* Quote calculation and optimal route evaluation: a dynamic-programming algorithm returns the 3 best fulfilment options out of ~25M offers within 50 ms.
+
+**ML Engineer** ¤ *Time-series prediction challenge*
+
+* GRU sequence model in PyTorch on ~250M rows of order-book data, stateful row-by-row inference; finals rank 75 of 1,448.
+
+---
+
+<div style="display: flex; flex-direction: row; justify-content: space-between">
+<div>08.2022 - 12.2026<br/><strong>Principal Consultant, AI/DevOps/FullStack Software Developer</strong></div>
 <div>
 <a href="https://www.reply.com/machine-learning-reply/de">Machine Learning Reply</a>  <i>Vienna, Austria</i>
 </div>
@@ -46,7 +64,7 @@ Principal consultant and hands-on software architect with 15+ years of experienc
 
 *Stack*: Node.js, React, Next.js • Java, Quarkus, Flyway • Python, PydanticAI • PostgreSQL, Cosmos DB, Redis • Apache Kafka, Flink, Confluent, Databricks • Azure AI Foundry/OpenAI, AWS Bedrock, LangChain, Langfuse, RAG, MCP, A2A • Terraform, Terragrunt, Kubernetes, Helm, Argo CD, Azure DevOps • Prometheus, Grafana • AWS, Azure
 
-**Senior Java Developer/DevOps** ¤ *Unified vehicles data streaming platform* ¤ 06.2024-Current
+**Senior Java Developer/DevOps** ¤ *Unified vehicles data streaming platform* ¤ 06.2024-12.2026
 
 * Designed and implemented the Quarkus platform services — a Management API for schemas, data orders, pipelines and provisioning, and a Deployment Service for Kafka topics, ACLs and identity pools on Confluent — integrated with Schema Registry and the customer's legacy vehicle-data services, with schema validation on ingestion; downstream, **Databricks** consumes the streams as **Apache Iceberg** tables.
 * Owned the Flink layer: pipeline persistence with automatic restart of failed jobs, a Redis-backed rules cache and Flink Pipelines massive migration/update tooling; delivery with **Argo CD/Helm/Cilium/Kyverno** and monitoring with **Prometheus and Grafana**.
@@ -54,6 +72,7 @@ Principal consultant and hands-on software architect with 15+ years of experienc
 * Cut gateway load and cost: gated the external authorization check eliminating **~5M redundant calls per 12 h**; diagnosed the API Management capacity ceiling and introduced a shared external Redis cache with a **99% token-cache hit rate**.
 * Migrated to the customer's new Kubernetes platform: Cilium network policies, Kyverno-compliant resources, checkpoint storage and CI service principals as code; Argo CD applications; Flink jobs mass upgrade to **Flink 2.3** and switch to managed identity.
 * Operations and quality: led root-cause analyses of production incidents and shipped fixes with regression tests; unit and integration tests with **Testcontainers** and **WireMock** behind coverage gates; security-scan compliance (BlackDuck, ORT) and **NIST 8000** security requirements with generated Confluence documentation; tooling for consumer lag, Flink job health and topic partitions.
+* Delivered a large share of the ~60 customer-facing API endpoints (about a quarter personally), CI/CD pipelines and Helm charts; 2nd/3rd-level support, TLS certificate handling, migration to TLS 1.2 and preparation for TLS 1.3; mentored junior and mid-level developers.
 
 **Solution Architect/AI Engineer** ¤ *Self-service agentic AI platform* ¤ 01.2026-09.2026
 
@@ -80,7 +99,6 @@ Principal consultant and hands-on software architect with 15+ years of experienc
 * Develop robust and resilient CI/CD platform with integrated unit and e2e tests (Playwright) and support for feature environments.
 * Introduce seamless user authentication and **role-based authorization (RBAC)** against AWS Cognito.
 * Add pluggable AI model support (AWS Bedrock, OpenAI) with **RAG**, image-processing and code-interpretation plugins; support collaborative chats, workspaces and documents over WebSockets and WebRTC.
-* Performance testing and source-code quality reviews to keep the application fast, secure and robust.
 
 **DevOps Engineer/Senior Developer** ¤ *Online Sales Forecasting Tool* ¤ 01.2024-06.2024
 
@@ -125,9 +143,6 @@ Participated in 20+ projects including NLP and text mining tool Intellexer.
 
 * **Crowdfunding software** — B2B platform for local businesses integrating the [Dwolla](https://www.dwolla.com/) payments service: web client and admin app architecture, CI (Bitbucket Pipelines, AWS CloudFormation) and a Node.js worker for money transfers, interest charges and financial audit.
 * **Medicine: DICOM/ECG parsing and analysis** — universal ECG data loader replacing per-format implementations (Physionet, EFS, ISHNE, HL7), a canvas-based web client for DICOM images (zoom, WL-transformation, measuring) and an ASP.NET MVC/SignalR clinic personnel sync tool.
-* **Online 360° video player/editor** — interactive video presentations with 360°/VR support: web and mobile app architecture, a custom Angular player component and a video streaming platform on Amazon S3/CloudFront.
-* **Microsoft Exchange integration** — e-mail archiving and processing products around MS Exchange, Outlook and Veritas Enterprise Vault: an Enterprise Vault filter in C# and C++14/COM that forwards parsed messages to ActiveMQ, and a profiled, optimised Compound File reader/writer in .NET.
-* **Cross-platform Cordova apps** — offline-first mobile apps handling 10–20 MB of JSON on the device through a custom async cache on the iOS file system, with a modular REST API and Redis response caching on the backend.
 
 ---
 
@@ -163,17 +178,19 @@ Belarusian National Technical University  <i>Minsk, Belarus</i>
 Computer-aided modeling system for simulation of real industrial robots and their environment: robot kinematics, collision detection and analytical programming. Taught IT courses at BNTU (Computer Networking Fundamentals, Mathematical Fundamentals of Programming of Robots).
 
 ### Skills
-- **JavaScript Full Stack**: (2002-now) TypeScript, React/redux, Angular, Node.js, Express, Next.js, REST/GraphQL
+- **JavaScript Full Stack**: (2002-now) TypeScript, React/redux, Angular (NgRx, Signals), Node.js, Express, Next.js, REST/GraphQL
 - **DevOps**: (2015-now) Docker, Terraform, Kubernetes, AWS, Azure, GCP, Gitlab
-- **Python**: (2008-now) Django, Flask, FastAPI, SQLAlchemy, Celery, NumPy, Pandas, Pytorch, scikit-learn
-- **Java**: (2004-now) Java 1.3/21, JBoss, Tomcat, Spring Framework, Spring Boot, Quarkus, Gradle
+- **AI/LLM**: Azure OpenAI, Azure AI Foundry, AWS Bedrock, PydanticAI, LangChain, LangGraph, Microsoft Agent Framework, MCP, A2A, RAG, LLM-as-a-Judge, Langfuse, LoRA fine-tuning, n8n
+- **Python**: (2008-now) Django, Flask, Werkzeug, FastAPI, SQLAlchemy, Celery, NumPy, Pandas, Pytorch, scikit-learn
+- **Java**: (2004-now, 10+ years in total, continuously since 2022) Java 1.3/21, JBoss, Tomcat, Spring Framework, Spring Boot, Quarkus, Gradle
+- **.NET/C#**: (2002-2018, again in 2026) ASP.NET MVC, Web API, SignalR; .NET 10 with Microsoft Agent Framework
 - Performed 500+ technical interviews in JavaScript, DevOps, Java, .NET, and Golang
 
 ### Education
 Belarusian National Technical University | Minsk, Belarus  *1997-2002* | Computer Science, Robotics
 
 ### Certifications
-* 06.2026: [Microsoft AI & ML Engineering](https://www.coursera.org/account/accomplishments/specialization/IJO7N1ZRIVU1)
+* 06.2026: [Microsoft AI & ML Engineering](https://www.coursera.org/account/accomplishments/specialization/IJO7N1ZRIVU1), incl. LoRA fine-tuning of LLMs on Azure
 * 01.2026: [AWS Generative AI Applications](https://coursera.org/share/23b43449064c4afbf75a5720870662bd)
 * 10.2025: [Confluent Certified Developer for Apache Kafka](https://certificates.confluent.io/edc46443-cd6d-4df4-b16b-cf93cbb12127)
 * 05.2024: HashiCorp Certified: [Terraform Associate (003)](https://www.credly.com/badges/557b7fc7-3b7d-4e0e-a3e9-3b2ae33e5ba2)
@@ -185,7 +202,7 @@ Belarusian National Technical University | Minsk, Belarus  *1997-2002* | Compute
 
 ### Languages & Work Authorization
 
-Russian (native) • English (full professional), IELTS 6.5, CEFR B2 • German (B2, sufficient for professional day-to-day work)<br/>
+Russian (native) • English (C1, full professional) • German (B2, sufficient for professional day-to-day work)<br/>
 Citizenship: Belarus • Austrian Red-White-Red Card (Rot-Weiß-Rot – Karte), valid until 07.2027 • permanent residence planned
 
 
