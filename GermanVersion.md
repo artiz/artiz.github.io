@@ -43,7 +43,7 @@ Selbstständig (eigenes Unternehmen)  <i>Wien, Österreich</i>
 </div>
 </div>
 
-**Java Backend Entwickler & Architekt** ¤ *Subsystem für verteiltes Auftragsmanagement (DOM), E-Commerce/Logistik* ¤ 11.2026-Heute
+**Java Backend Entwickler & Architekt** ¤ *Auftragsmanagement-Subsystem, E-Commerce/Logistik* ¤ 11.2026-Heute
 
 * Festpreis-Unterauftrag: Architektur und Umsetzung eines Auftragsmanagement-Subsystems, das Bezugsquelle, Lieferzusage und Fulfillment-Kosten bestimmt — Java 21 ohne Spring Boot, PostgreSQL, Kafka mit Transactional Outbox, Redis, idempotente Verarbeitung und Durable Timers, OpenAPI/AsyncAPI-Verträge mit Nachbarsystemen, JUnit 5 und Testcontainers; KI-gestützte Umsetzung mit Claude Code.
 

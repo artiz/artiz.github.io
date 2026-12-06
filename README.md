@@ -44,7 +44,7 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 </div>
 </div>
 
-**Java Backend Developer & Architect** ¤ *Distributed order management (DOM) subsystem, e-commerce/logistics* ¤ 11.2026-Current
+**Java Backend Developer & Architect** ¤ *Order management subsystem, e-commerce/logistics* ¤ 11.2026-Current
 
 * Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost — Java 21 without Spring Boot, PostgreSQL, Kafka with transactional outbox, Redis, idempotent processing and durable timers, OpenAPI/AsyncAPI contracts with adjacent systems, JUnit 5 and Testcontainers; AI-assisted delivery with Claude Code.
 

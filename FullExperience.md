@@ -46,7 +46,7 @@ _Freelance (own company), Vienna, Austria_
 
 Position: Freelance Software Architect / AI Engineer
 
-📦 *Distributed order management (DOM) subsystem, e-commerce/logistics – Java Backend Developer & Architect*
+📦 *Order management subsystem, e-commerce/logistics – Java Backend Developer & Architect*
 
 Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUnit 5, Testcontainers, Docker, Claude Code
 
