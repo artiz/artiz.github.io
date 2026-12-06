@@ -31,7 +31,7 @@ Vienna ¤ Austria <br/>
 
 Principal consultant and hands-on software architect with 20+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Azure-native AI and agent architecture (Azure AI Foundry, LLM agents, RAG and knowledge retrieval, human-in-the-loop workflows, evaluation and observability, MCP), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
 
-### Open Source & Side Projects
+### Side Projects
 - **[docling.rs](https://github.com/docling-project/docling.rs)** — High-performance Rust reimplementation of Python Docling, adopted into the official Docling project; converts 30+ document formats (PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, audio) into a unified `DoclingDocument` for AI/RAG pipelines. Pure-Rust PDF parser with an ONNX layout/TableFormer/OCR stack, Node.js/TypeScript bindings and LangChain integration.
 - **[KateChat](https://github.com/artiz/kate-chat)** — Self-hosted, multi-provider LLM chat platform (open ChatGPT alternative). React/TypeScript frontend with Node.js and Rust backends; integrates AWS Bedrock, OpenAI, and Yandex AI with RAG (Docling), MCP, in-browser Python (Pyodide), and image generation. GraphQL API, WebSocket subscriptions, PostgreSQL/Redis, Docker.
 - **[AZ Budget](https://github.com/artiz/az-budget)** — Android household-budget app that keeps a yearly Excel workbook in the user's cloud folder (Google Drive, Dropbox) as its database. Flutter app with a Rust core: on-device receipt OCR with docling.rs, bank-statement import via OpenAI structured outputs, and an xlsx patcher that preserves formulas and charts. Available on [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
@@ -49,7 +49,7 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 * Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost — Java 21 without Spring Boot, PostgreSQL, Kafka with transactional outbox, Redis, idempotent processing and durable timers, OpenAPI/AsyncAPI contracts with adjacent systems, JUnit 5 and Testcontainers; AI-assisted delivery with Claude Code.
 * Quote calculation and optimal route evaluation: a dynamic-programming algorithm returns the 3 best fulfilment options out of ~25M offers within 50 ms.
 
-**ML Engineer** ¤ *Time-series prediction challenge*
+**ML Engineer** ¤ *[Time-series prediction challenge](https://wundernn.io/connectome)*
 
 * GRU sequence model in PyTorch on ~250M rows of order-book data, stateful row-by-row inference; finals rank 75 of 1,448.
 
@@ -67,22 +67,22 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 **Senior Java Developer/DevOps** ¤ *Unified vehicles data streaming platform* ¤ 06.2024-12.2026
 
 * Designed and implemented the Quarkus platform services — a Management API for schemas, data orders, pipelines and provisioning, and a Deployment Service for Kafka topics, ACLs and identity pools on Confluent — integrated with Schema Registry and the customer's legacy vehicle-data services, with schema validation on ingestion; downstream, **Databricks** consumes the streams as **Apache Iceberg** tables.
-* Owned the Flink layer: pipeline persistence with automatic restart of failed jobs, a Redis-backed rules cache and Flink Pipelines massive migration/update tooling; delivery with **Argo CD/Helm/Cilium/Kyverno** and monitoring with **Prometheus and Grafana**.
+* Owned the Flink layer: pipeline persistence with automatic restart of failed jobs, a Redis-backed rules cache and mass migration tooling for Flink pipelines; monitoring with **Prometheus and Grafana**.
 * Hardened and scaled the Azure edge at **~1.5B requests/day** with peaks of **~40K req/s**: tuned **Azure API Management** and deployed its **Self-hosted Gateway**, cutting average latency from 21 to 16 ms; mTLS for consumers, in-app JWT validation behind an off/shadow/enforce switch and **managed identity instead of SPN credentials**; **Terraform/Terragrunt** for five environments.
 * Cut gateway load and cost: gated the external authorization check eliminating **~5M redundant calls per 12 h**; diagnosed the API Management capacity ceiling and introduced a shared external Redis cache with a **99% token-cache hit rate**.
-* Migrated to the customer's new Kubernetes platform: Cilium network policies, Kyverno-compliant resources, checkpoint storage and CI service principals as code; Argo CD applications; Flink jobs mass upgrade to **Flink 2.3** and switch to managed identity.
-* Operations and quality: led root-cause analyses of production incidents and shipped fixes with regression tests; unit and integration tests with **Testcontainers** and **WireMock** behind coverage gates; security-scan compliance (BlackDuck, ORT) and **NIST 8000** security requirements with generated Confluence documentation; tooling for consumer lag, Flink job health and topic partitions.
+* Migrated to the customer's new Kubernetes platform (**Argo CD/Helm/Cilium/Kyverno**, policies as code) and mass-upgraded Flink jobs to **Flink 2.3** with managed identity.
+* Operations and quality: led root-cause analyses of production incidents and shipped fixes with regression tests; unit and integration tests with **Testcontainers** and **WireMock** behind coverage gates; security-scan compliance (BlackDuck, ORT) and **NIST 8000** security requirements.
 * Delivered a large share of the ~60 customer-facing API endpoints (about a quarter personally), CI/CD pipelines and Helm charts; 2nd/3rd-level support, TLS certificate handling, migration to TLS 1.2 and preparation for TLS 1.3; mentored junior and mid-level developers.
 
 **Solution Architect/AI Engineer** ¤ *Self-service agentic AI platform* ¤ 01.2026-09.2026
 
-* Owned end to end a self-service agentic platform where a non-engineer describes an AI agent in chat, gets it back as an editable visual workflow, publishes it, and real inbound traffic runs it over a shared mailbox, embeddable web forms, live phone calls (WebRTC) and cron schedules; agents and model deployments run on **Azure AI Foundry** and ground answers in its **vector stores** (upload, ingestion, run-time retrieval — a RAG knowledge layer), reply in the customer's language, hand results to Salesforce and SAP, and reach customer systems through OAuth2-secured **MCP** servers with tokens AES-256-GCM-encrypted under a Key Vault data key.
+* Owned end to end a self-service agentic platform where a non-engineer describes an AI agent in chat, gets it back as an editable visual workflow, publishes it, and real inbound traffic runs it over a shared mailbox, embeddable web forms, live phone calls (WebRTC) and cron schedules; agents and model deployments run on **Azure AI Foundry** and ground answers in its **vector stores** (upload, ingestion, run-time retrieval — a RAG knowledge layer), and reply in the customer's language.
 * Designed the architecture: a Next.js portal, Azure Function Apps (dispatcher and executor on **PydanticAI** over the Azure OpenAI Responses API) and Storage Queues as the only seams between portal, generation bot and runtime — streamed output, retry classification and a Redis-backed **human-in-the-loop** pause/resume primitive.
-* Made it multi-tenant by construction (domain-based tenant resolution, a tenant predicate on every query, a build-failing test for any query that omits it) and shippable either as a shared portal with per-customer branding or as a single-tenant install in the customer's own Azure subscription; **Terraform** covers every Azure resource and **GitHub Actions with OIDC federated credentials** apply it — bootstrap workflow for the state backend, Entra ID app registrations and Key Vault, with customer onboarding reduced to one GitHub Environment plus a tfvars file.
+* Made it multi-tenant by construction (domain-based tenant resolution, a tenant predicate on every query, a build-failing test for any query that omits it) and shippable either as a shared portal with per-customer branding or as a single-tenant install in the customer's own Azure subscription; **Terraform** for every Azure resource, applied by **GitHub Actions with OIDC federated credentials**; customer onboarding is one GitHub Environment plus a tfvars file.
 * Built the visual workflow builder on **ReactFlow**: an autosaving canvas, a streaming assistant that generates workflow JSON from a chat description, and per-node inspectors; one JSON contract is shared by canvas, generation bot, dispatcher and executor, so a new capability is a new node type rather than a new pipeline.
 * Built the realtime voice channel end to end: phone-number registry and number-to-workflow routing, browser **WebRTC** sessions on short-lived ephemeral tokens so the account key never leaves the server, caller-side transcription, a server-scoped in-call knowledge-search tool, and post-call handover of the full transcript to an agent.
 * Operational surfaces and delivery: agent library with run aggregates, template catalogue, live run monitoring over Redis pub/sub and **SSE**, Office 365 mail ingestion via Logic Apps; unit and integration tests on the TypeScript and Python sides, architecture documentation, **ADRs** and operational runbooks.
-* Integrations: MCP servers on a full OAuth2 authorization-code flow with automatic token refresh and per-person credentials bound to a single workflow, so a shared server never means a shared identity; Salesforce case creation and SAP hand-off as agent tools; a shared React/Tailwind component library and a cross-cloud public hostname (Route 53 records bound to an Azure Container App custom domain).
+* Integrations: **MCP** servers on a full OAuth2 authorization-code flow with AES-256-GCM-encrypted tokens, automatic refresh and per-person credentials bound to a single workflow, so a shared server never means a shared identity; Salesforce case creation and SAP hand-off as agent tools.
 
 **Solution Architect/FullStack** ¤ *Scheduling, billing and contract platform for concert organisers* ¤ 06.2026-09.2026
 
@@ -200,10 +200,15 @@ Belarusian National Technical University | Minsk, Belarus  *1997-2002* | Compute
 * 09.2016: [MCSA: Web Applications](https://www.credly.com/badges/0daf0adb-71dc-4fc3-8c5a-203c3e0c0fdc) ([certificate](assets/MCSA_Web_Applications.pdf))
 * 02.2013: Microsoft Certified Solutions Developer: Web Applications
 
-### Languages & Work Authorization
+### Languages
 
-Russian (native) • English (C1, full professional) • German (B2, sufficient for professional day-to-day work)<br/>
-Citizenship: Belarus • Austrian Red-White-Red Card (Rot-Weiß-Rot – Karte), valid until 07.2027 • permanent residence planned
+Russian (native) • English (C1, full professional) • German (B2, sufficient for professional day-to-day work)
+
+### Legal
+
+Citizenship: Belarus • Austrian Red-White-Red Card (Rot-Weiß-Rot – Karte), valid until 07.2027 • permanent residence planned<br/>
+Company: Kustikov Artem, trading as AZ Software, Vienna • GISA: 40135373 • DUNS: 303268513 • WKO member no.: 661295<br/>
+Trade licence (freies Gewerbe): Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik
 
 
 

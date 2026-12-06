@@ -30,7 +30,7 @@ Wien ¤ Österreich <br/>
 
 Principal Consultant und praxisorientierter Softwarearchitekt mit über 20 Jahren Erfahrung in der Konzeption und durchgängigen Umsetzung skalierbarer, cloud-nativer Systeme. Ich verantworte Architektur und Engineering für **KI/LLM-gestützte Anwendungen**, **verteilte ereignisgesteuerte Plattformen** und **Full-Stack-Webprodukte** und übersetze Geschäftsziele in widerstandsfähige, gut steuerbare Lösungen. Schwerpunkte: Azure-native KI- und Agentenarchitektur (Azure AI Foundry, LLM-Agenten, RAG und Wissenszugriff, Human-in-the-Loop-Workflows, Evaluation und Observability, MCP), Enterprise-Solution- und Microservices-Architektur, Infrastructure as Code und Platform Engineering (Terraform, Kubernetes, CI/CD, Managed Identity und RBAC), Cloud-Infrastruktur (Azure, AWS, GCP) sowie Echtzeit-Datenströme (Kafka, Flink). Ich verbinde technische Führung mit umfassender Liefererfahrung — Mentoring von Teams, Etablierung von Engineering-Best-Practices und die Bereitstellung skalierbarer Produktionssysteme.
 
-### Open-Source- und Nebenprojekte
+### Nebenprojekte
 - **[docling.rs](https://github.com/docling-project/docling.rs)** — Performante Rust-Neuimplementierung von Python Docling, aufgenommen in das offizielle Docling-Projekt, die über 30 Dokumentformate (PDF, DOCX, PPTX, XLSX, HTML, EPUB, Bilder, Audio) in eine einheitliche `DoclingDocument`-Struktur für KI/RAG-Pipelines umwandelt. Reiner Rust-PDF-Parser mit ONNX-Layout/TableFormer/OCR-Stack sowie Node.js/TypeScript-Bindings und LangChain-Integration.
 - **[KateChat](https://github.com/artiz/kate-chat)** — Selbst-gehostete Multi-Provider-LLM-Chat-Plattform (offene ChatGPT-Alternative). React/TypeScript-Frontend mit Node.js- und Rust-Backend; integriert AWS Bedrock, OpenAI und Yandex AI mit RAG (Docling), MCP, In-Browser-Python (Pyodide) und Bildgenerierung. GraphQL-API, WebSocket-Subscriptions, PostgreSQL/Redis.
 - **[AZ Budget](https://github.com/artiz/az-budget)** — Android-App für das Haushaltsbudget mit einer Excel-Jahresdatei im Cloud-Ordner des Nutzers als Datenbank. Flutter-App mit Rust-Kern: Beleg-OCR auf dem Gerät mit docling.rs, Import von Kontoauszügen über OpenAI Structured Outputs und ein xlsx-Patcher, der Formeln und Diagramme erhält. Verfügbar bei [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
@@ -48,7 +48,7 @@ Selbstständig (eigenes Unternehmen)  <i>Wien, Österreich</i>
 * Festpreis-Unterauftrag: Architektur und Umsetzung eines Auftragsmanagement-Subsystems, das Bezugsquelle, Lieferzusage und Fulfillment-Kosten bestimmt — Java 21 ohne Spring Boot, PostgreSQL, Kafka mit Transactional Outbox, Redis, idempotente Verarbeitung und Durable Timers, OpenAPI/AsyncAPI-Verträge mit Nachbarsystemen, JUnit 5 und Testcontainers; KI-gestützte Umsetzung mit Claude Code.
 * Angebotskalkulation und Bewertung optimaler Routen: ein Algorithmus mit dynamischer Programmierung ermittelt aus ~25 Mio. Angeboten die 3 besten Fulfillment-Optionen in 50 ms.
 
-**ML Engineer** ¤ *Wettbewerb Zeitreihenprognose*
+**ML Engineer** ¤ *[Wettbewerb Zeitreihenprognose](https://wundernn.io/connectome)*
 
 * GRU-Sequenzmodell in PyTorch auf ~250 Mio. Zeilen Orderbuch-Daten, zustandsbehaftete zeilenweise Inferenz; Finale Platz 75 von 1.448.
 
@@ -66,22 +66,22 @@ Selbstständig (eigenes Unternehmen)  <i>Wien, Österreich</i>
 **Senior Java Entwickler/DevOps** ¤ *Plattform für einheitliches Fahrzeugdaten-Streaming* ¤ 06.2024-12.2026
 
 * Entwurf und Implementierung der Quarkus-Plattformdienste — Management API für Schemata, Datenbestellungen, Pipelines und Provisionierung, Deployment Service für Kafka-Topics, ACLs und Identity Pools auf Confluent — integriert mit Schema Registry und den Legacy-Fahrzeugdatendiensten des Kunden; nachgelagert konsumiert **Databricks** die Datenströme als **Apache-Iceberg**-Tabellen.
-* Verantwortung für die Flink-Schicht: Pipeline-Persistenz mit Auto-Restart fehlgeschlagener Jobs, Redis-gestützter Regel-Cache und Tooling für massenhafte Migration/Aktualisierung von Flink-Pipelines; Auslieferung mit **Argo CD/Helm/Cilium/Kyverno**, Monitoring mit **Prometheus und Grafana**.
+* Verantwortung für die Flink-Schicht: Pipeline-Persistenz mit Auto-Restart fehlgeschlagener Jobs, Redis-gestützter Regel-Cache und Tooling für die Massenmigration von Flink-Pipelines; Monitoring mit **Prometheus und Grafana**.
 * Härtung und Skalierung der Azure-Edge bei **~1,5 Mrd. Requests/Tag** mit Spitzen von **~40K req/s**: Tuning von **Azure API Management** und Einführung des **Self-hosted Gateway**, durchschnittliche Latenz von 21 auf 16 ms gesenkt; mTLS für Konsumenten, In-App-JWT-Validierung hinter einem Off/Shadow/Enforce-Schalter und **Managed Identity statt SPN-Credentials**; **Terraform/Terragrunt** für fünf Umgebungen.
 * Weniger Last und Kosten am Gateway: externe Autorisierungsprüfung gesteuert — **~5 Mio. überflüssige Aufrufe pro 12 h** eingespart; Kapazitätsgrenze von API Management analysiert und gemeinsamen Redis-Cache mit **99 % Trefferquote beim Token-Cache** eingeführt.
-* Umzug auf die neue Kubernetes-Plattform des Kunden: Cilium-Policies, Kyverno-konforme Ressourcen, Checkpoint-Speicher und CI-Service-Principals als Code; Argo-CD-Applikationen; Flink-Jobs per Massen-Upgrade auf **Flink 2.3** und Umstellung auf Managed Identity.
-* Betrieb und Qualität: Root-Cause-Analysen von Produktionsvorfällen geleitet und Fixes mit Regressionstests ausgeliefert; Unit- und Integrationstests mit **Testcontainers** und **WireMock** hinter Coverage-Gates; Einhaltung von Security-Scans (BlackDuck, ORT) und **NIST-8000**-Sicherheitsanforderungen mit generierter Confluence-Dokumentation; Tooling für Consumer-Lag, Flink-Job-Zustand und Topic-Partitionen.
+* Umzug auf die neue Kubernetes-Plattform des Kunden (**Argo CD/Helm/Cilium/Kyverno**, Policies as Code) und Massen-Upgrade der Flink-Jobs auf **Flink 2.3** mit Managed Identity.
+* Betrieb und Qualität: Root-Cause-Analysen von Produktionsvorfällen geleitet und Fixes mit Regressionstests ausgeliefert; Unit- und Integrationstests mit **Testcontainers** und **WireMock** hinter Coverage-Gates; Einhaltung von Security-Scans (BlackDuck, ORT) und **NIST-8000**-Sicherheitsanforderungen.
 * Großen Teil der rund 60 kundenseitigen API-Endpunkte umgesetzt (etwa ein Viertel persönlich), dazu CI/CD-Pipelines und Helm-Charts; Second- und Third-Level-Support, TLS-Zertifikate, Migration auf TLS 1.2 und Vorbereitung auf TLS 1.3; Mentoring von Junior- und Mid-Level-Entwicklern.
 
 **Solution Architect/AI Engineer** ¤ *Self-Service-Plattform für agentische KI* ¤ 01.2026-09.2026
 
-* End-to-End-Verantwortung für eine Self-Service-Plattform: Fachanwender beschreiben einen KI-Agenten im Chat, erhalten ihn als bearbeitbaren visuellen Workflow, veröffentlichen ihn und betreiben ihn mit echtem Traffic über gemeinsames Postfach, einbettbare Webformulare, Live-Telefonate (WebRTC) und Cron-Zeitpläne; Agenten und Modell-Deployments laufen auf **Azure AI Foundry**, Antworten stützen sich auf dessen **Vector Stores** (Upload, Ingestion, Retrieval zur Laufzeit — RAG-Wissensschicht), erfolgen in der Sprache des Kunden, gehen an Salesforce und SAP; Kundensysteme werden über OAuth2-gesicherte **MCP**-Server erreicht (Tokens AES-256-GCM-verschlüsselt, Key-Vault-Schlüssel).
+* End-to-End-Verantwortung für eine Self-Service-Plattform: Fachanwender beschreiben einen KI-Agenten im Chat, erhalten ihn als bearbeitbaren visuellen Workflow, veröffentlichen ihn und betreiben ihn mit echtem Traffic über gemeinsames Postfach, einbettbare Webformulare, Live-Telefonate (WebRTC) und Cron-Zeitpläne; Agenten und Modell-Deployments laufen auf **Azure AI Foundry**, Antworten stützen sich auf dessen **Vector Stores** (Upload, Ingestion, Retrieval zur Laufzeit — RAG-Wissensschicht), und erfolgen in der Sprache des Kunden.
 * Entwurf der Architektur: ein Next.js-Portal, Azure Function Apps (Dispatcher und Executor auf **PydanticAI** über die Azure OpenAI Responses API) und Storage Queues als einzige Schnittstellen zwischen Portal, Generierungs-Bot und Laufzeit — gestreamte Ausgabe, Retry-Klassifizierung und Redis-gestütztes **Human-in-the-Loop**-Pause/Resume.
-* Mandantenfähigkeit von Grund auf (domainbasierte Mandantenauflösung, Mandanten-Prädikat in jeder Abfrage, Build-brechender Test); Auslieferung als gemeinsames Portal mit kundenspezifischem Branding oder als Single-Tenant-Installation beim Kunden, aufgebaut mit **Terraform** für jede Azure-Ressource und **GitHub Actions mit OIDC-Federated-Credentials** — Bootstrap-Workflow für das State-Backend, Entra-ID-App-Registrierungen und Key Vault; das Kunden-Onboarding ist ein GitHub Environment plus tfvars-Datei.
+* Mandantenfähigkeit von Grund auf (domainbasierte Mandantenauflösung, Mandanten-Prädikat in jeder Abfrage, Build-brechender Test); Auslieferung als gemeinsames Portal mit kundenspezifischem Branding oder als Single-Tenant-Installation beim Kunden, **Terraform** für jede Azure-Ressource, ausgerollt über **GitHub Actions mit OIDC-Federated-Credentials**; das Kunden-Onboarding ist ein GitHub Environment plus tfvars-Datei.
 * Visueller Workflow-Builder auf **ReactFlow**: automatisch speichernde Arbeitsfläche, ein streamender Assistent, der Workflow-JSON aus einer Chat-Beschreibung erzeugt, und Inspektoren je Knoten; ein JSON-Vertrag für Arbeitsfläche, Generierungs-Bot, Dispatcher und Executor, sodass eine neue Fähigkeit ein neuer Knotentyp ist statt einer neuen Pipeline.
 * Echtzeit-Sprachkanal End-to-End: Rufnummernverwaltung und Routing auf Workflows, **WebRTC**-Sitzungen im Browser mit kurzlebigen Ephemeral Tokens (der Kontoschlüssel verlässt nie den Server), Transkription auf Anruferseite, serverseitig eingegrenzte Wissenssuche im Gespräch und Übergabe des Transkripts an einen Agenten.
 * Betriebsoberflächen und Auslieferung: Agentenbibliothek mit Laufstatistiken, Vorlagenkatalog, Live-Monitoring der Läufe über Redis Pub/Sub und **SSE**, Office-365-Mail-Eingang über Logic Apps; Unit- und Integrationstests auf TypeScript- und Python-Seite, Architekturdokumentation, **ADRs** und Betriebshandbücher.
-* Integrationen: MCP-Server mit vollständigem OAuth2-Authorization-Code-Flow, automatischer Token-Erneuerung und personenbezogenen, an einen Workflow gebundenen Zugangsdaten — ein gemeinsamer Server bedeutet nie eine gemeinsame Identität; Salesforce-Fallanlage und SAP-Übergabe als Agenten-Tools; gemeinsame React/Tailwind-Komponentenbibliothek und ein Cloud-übergreifender öffentlicher Hostname (Route-53-Einträge auf eine Custom Domain einer Azure Container App).
+* Integrationen: **MCP**-Server mit vollständigem OAuth2-Authorization-Code-Flow, AES-256-GCM-verschlüsselten Tokens, automatischer Erneuerung und personenbezogenen, an einen Workflow gebundenen Zugangsdaten — ein gemeinsamer Server bedeutet nie eine gemeinsame Identität; Salesforce-Fallanlage und SAP-Übergabe als Agenten-Tools.
 
 **Solution Architect/FullStack** ¤ *Plattform für Einteilung, Abrechnung und Verträge von Konzertveranstaltern* ¤ 06.2026-09.2026
 
@@ -199,7 +199,12 @@ Belarusian National Technical University | Minsk, Belarus  *1997-2002* | Informa
 * 09.2016: [MCSA: Web Applications](https://www.credly.com/badges/0daf0adb-71dc-4fc3-8c5a-203c3e0c0fdc) ([Zertifikat](assets/MCSA_Web_Applications.pdf))
 * 02.2013: Microsoft Certified Solutions Developer: Web Applications
 
-### Sprachen & Arbeitsmarktzugang
+### Sprachen
 
-Russisch (Muttersprache) • Englisch (C1, verhandlungssicher) • Deutsch (B2, ausreichend für den professionellen Berufsalltag)<br/>
-Staatsbürgerschaft: Belarus • Rot-Weiß-Rot – Karte, gültig bis 07.2027 • Umstieg auf Daueraufenthalt geplant
+Russisch (Muttersprache) • Englisch (C1, verhandlungssicher) • Deutsch (B2, ausreichend für den professionellen Berufsalltag)
+
+### Rechtliches
+
+Staatsbürgerschaft: Belarus • Rot-Weiß-Rot – Karte, gültig bis 07.2027 • Umstieg auf Daueraufenthalt geplant<br/>
+Firma: Kustikov Artem (AZ Software), Wien • GISA-Zahl: 40135373 • DUNS: 303268513 • WKO-Nr.: 661295<br/>
+Gewerbewortlaut (freies Gewerbe): Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik

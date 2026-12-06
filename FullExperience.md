@@ -54,7 +54,7 @@ Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUn
 * Reliability by design: transactional outbox, idempotent processing and durable timers, so no deadline is lost or fired twice and outgoing messages survive broker outages.
 * Quote calculation and optimal route evaluation: a dynamic-programming algorithm returns the 3 best fulfilment options out of ~25M offers within 50 ms.
 
-📦 *Time-series prediction challenge – ML Engineer*
+📦 *[Time-series prediction challenge](https://wundernn.io/connectome) – ML Engineer*
 
 Stack: Python, PyTorch, Parquet
 
@@ -120,7 +120,7 @@ Kubernetes platform migration
 Operations and quality
 
 * Led root-cause analyses of production incidents (stale ArgoCD sync, Grafana token divergence after targeted Terraform applies, soft-deleted pipelines blocking data orders) and delivered fixes with regression tests.
-* Wrote unit and integration tests (Testcontainers, WireMock), stabilised flaky suites and maintained coverage gates; kept dependencies and container images compliant with security scans (BlackDuck, ORT, OSPO findings).
+* Wrote unit and integration tests (Testcontainers, WireMock), stabilised flaky suites and maintained coverage gates; kept dependencies and container images compliant with security scans (BlackDuck, ORT, OSPO findings); built tooling for consumer lag, Flink job health and topic partitions.
 * Built operational tooling: ADX consumer-lag checker, Flink job monitor, topic partition limiter, connection checker.
 * Implemented about a quarter of the ~60 customer-facing API endpoints and supported CI/CD pipelines, Helm charts and DevOps tasks; 2nd/3rd-level support, TLS certificate handling, migration to TLS 1.2 and preparation for TLS 1.3; mentored junior and mid-level developers.
 
@@ -509,10 +509,17 @@ Credential ID: [7QJUMHP9B5UX](https://www.coursera.org/account/accomplishments/s
 * 🇬🇧 English (C1, full professional) 
 * 🇩🇪 German (B2, sufficient for professional day-to-day work) 
 
-## Work Authorization
+## Legal
 
 * Citizenship: Belarus
 * Austrian Red-White-Red Card (Rot-Weiß-Rot – Karte), valid until 07.2027; switch to permanent residence planned
+* Company name (Firmenname): Kustikov Artem
+* Business name (Geschäftsbezeichnung): AZ Software
+* Trade licence (Gewerbeart: freies Gewerbe): Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik
+* Trade licence location (Standort der Gewerbeberechtigung): Vienna (Wien)
+* GISA number: 40135373
+* DUNS number: 303268513
+* WKO member number: 661295
 
 ## Interests
 
