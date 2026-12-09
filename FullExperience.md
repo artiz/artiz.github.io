@@ -364,7 +364,7 @@ Tasks:
 
 ### 10.2006 - 10.2008
 
-InventionMachine - now [IHS Markit](https://ihsmarkit.com/)
+InventionMachine - later IHS Markit, now part of [S&P Global](https://www.spglobal.com/)
 
 _Innovation Software Development Company_
 
@@ -372,7 +372,7 @@ Position: Software Developer
 
 Technologies: .NET, C#, C++, ATL/MFC, JavaScript/AJAX, Java, ColdFusion
 
-Worked on UI and SDK for [GoldFire Innovator (Goldfire Cognitive Search)](https://ihsmarkit.com/products/enterprise-knowledge.html )
+Worked on UI and SDK for [GoldFire Innovator (Goldfire Cognitive Search)](https://www.spglobal.com/engineering/en/products/goldfire.html)
 
 Tasks:
 * MS SharePoint Portal Connector to enumerate document libraries/folders and download documents/metadata from SharePoint storage using WSS SOAP web-services

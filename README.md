@@ -149,7 +149,7 @@ Participated in 20+ projects including NLP and text mining tool Intellexer.
 <div style="display: flex; flex-direction: row; justify-content: space-between;">
 <div>10.2006 - 10.2008<br/><strong>Senior Software Developer</strong></div>
 <div>
-InventionMachine/<a href="https://ihsmarkit.com/">IHS Markit</a>  <i>Minsk, Belarus</i>
+InventionMachine (now <a href="https://www.spglobal.com/">S&amp;P Global</a>)  <i>Minsk, Belarus</i>
 </div>
 </div>
 
