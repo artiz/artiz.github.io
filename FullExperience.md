@@ -46,7 +46,7 @@ _Freelance (own company), Vienna, Austria_
 
 Position: Freelance Software Architect / AI Engineer
 
-📦 *Order management subsystem, e-commerce/logistics – Java Backend Developer & Architect*
+🚚 *Order management subsystem, e-commerce/logistics – Java Backend Developer & Architect*
 
 Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUnit 5, Testcontainers, Docker, Claude Code
 
@@ -54,7 +54,7 @@ Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUn
 * Reliability by design: transactional outbox, idempotent processing and durable timers, so no deadline is lost or fired twice and outgoing messages survive broker outages.
 * Quote calculation and optimal route evaluation: a dynamic-programming algorithm returns the 3 best fulfilment options out of ~25M offers within 50 ms.
 
-📦 *[Time-series prediction challenge](https://wundernn.io/connectome) – ML Engineer*
+📊 *[Time-series prediction challenge](https://wundernn.io/connectome) – ML Engineer*
 
 Stack: Python, PyTorch, Parquet
 
@@ -190,7 +190,7 @@ Stack: Node.js (express, restify), ReactJS (TypeScript, redux, lerna, grpc-web),
 
 Tasks:
 * Performed nodejs microservices profiling and code refactoring/optimization. Got about 90% minimization of synchronous code execution in public REST API implementation methods.
-* Developed rich interactive UI for ETL tool with [React Flow](https://reactflow.dev/), [dagre](https://www.findbestopensource.com/product/dagrejs-dagre) and GRPC
+* Developed rich interactive UI for ETL tool with [React Flow](https://reactflow.dev/), [dagre](https://github.com/dagrejs/dagre) and GRPC
 * Designed and implemented [Box.com](https://www.box.com/) and [Dropbox](https://www.dropbox.com/) connectors for ETL engine (Go lang)
 * Worked on excelize library integration into ETL engine XSL processor (Go lang), fixed several [issues](https://github.com/qax-os/excelize/pulls?q=is%3Apr+is%3Amerged+artiz) in library code.
 * Worked on [Threedium](https://threedium.co.uk/) 3D models integration covering it with custom React component
@@ -364,7 +364,7 @@ Tasks:
 
 ### 10.2006 - 10.2008
 
-[InventionMachine](https://invention-machine.com/) - now [IHS Markit](https://ihsmarkit.com/)
+InventionMachine - later IHS Markit, now part of [S&P Global](https://www.spglobal.com/)
 
 _Innovation Software Development Company_
 
@@ -372,7 +372,7 @@ Position: Software Developer
 
 Technologies: .NET, C#, C++, ATL/MFC, JavaScript/AJAX, Java, ColdFusion
 
-Worked on UI and SDK for [GoldFire Innovator (Goldfire Cognitive Search)](https://ihsmarkit.com/products/enterprise-knowledge.html )
+Worked on UI and SDK for [GoldFire Innovator (Goldfire Cognitive Search)](https://www.spglobal.com/engineering/en/products/goldfire.html)
 
 Tasks:
 * MS SharePoint Portal Connector to enumerate document libraries/folders and download documents/metadata from SharePoint storage using WSS SOAP web-services
@@ -460,18 +460,18 @@ Also worked as teacher in the staff of BNTU and taught several IT-related course
 
 *08.2022*
 
-* DevOps on AWS ([Coursera](https://www.coursera.org/specializations/aws-devops)). 
+* DevOps on AWS (Coursera). 
 Credential ID: [E7P44QJ7Q5YY](https://coursera.org/share/245636d69ad3646f868b10d707509883)
 
 
 *04.2017* 
 
-* Machine Learning and Data Analysis from MIPT/Yandex ([Coursera](https://www.coursera.org/specializations/machine-learning-data-analysis)). Diploma project - Sentiment Analysis App.
+* Machine Learning and Data Analysis from MIPT/Yandex (Coursera). Diploma project - Sentiment Analysis App.
 Credential ID: [7QJUMHP9B5UX](https://www.coursera.org/account/accomplishments/specialization/certificate/7QJUMHP9B5UX)
 
 *09.2016* 
 
-* Microsoft Certified Solutions Associate: Web Applications (Certification Number: [F810-0741](MCSA_Web_Applications.pdf))
+* Microsoft Certified Solutions Associate: Web Applications (Certification Number: [F810-0741](assets/MCSA_Web_Applications.pdf))
 
 [![MCSA Web Applications](assets/MCSA_Web_Applications.png)](https://www.credly.com/badges/0daf0adb-71dc-4fc3-8c5a-203c3e0c0fdc)
 
@@ -494,14 +494,6 @@ Credential ID: [7QJUMHP9B5UX](https://www.coursera.org/account/accomplishments/s
 *11.2004*
 
 * Robotics exhibition at VVC (All-russian exhibition centre) - Presented own robot simulation system on "Robotics and mechatronics" conference
-
-
-## Articles 
-
-[Small and Reliable C++ HTTP Server with Complete ASP.NET Support](https://www.codeproject.com/Articles/33141/Small-and-Reliable-C-HTTP-Server-with-Complete-ASP)
-
-[AWUI - a simple web user interface library with AJAX support](https://www.codeproject.com/Articles/17459/AWUI-a-simple-web-user-interface-library-with-AJAX)
-
 
 
 ## Languages

@@ -29,7 +29,7 @@ Vienna ¤ Austria <br/>
 </div>
 </div>
 
-Principal consultant and hands-on software architect with 20+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Azure-native AI and agent architecture (Azure AI Foundry, LLM agents, RAG and knowledge retrieval, human-in-the-loop workflows, evaluation and observability, MCP), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
+Principal consultant and hands-on software architect with 20+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Cloud-native AI (Azure AI Foundry, AWS Bedrock, Google Vertex AI) and agent architecture (LLM agents, RAG and custom tools, MCP and A2A, human-in-the-loop workflows, evaluation and observability), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
 
 ### Side Projects
 - **[docling.rs](https://github.com/docling-project/docling.rs)** — High-performance Rust reimplementation of Python Docling, adopted into the official Docling project; converts 30+ document formats (PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, audio) into a unified `DoclingDocument` for AI/RAG pipelines. Pure-Rust PDF parser with an ONNX layout/TableFormer/OCR stack, Node.js/TypeScript bindings and LangChain integration.
@@ -124,7 +124,7 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 
 Large B2B project in the fashion industry, evaluated as #1 in the US market: integration tasks, a custom ETL engine, and migration of a legacy Ampersand.JS frontend to ReactJS.
 
-* Profiled and optimised Node.js microservices, cutting synchronous code execution in public REST API methods by ~90%; developed a rich interactive UI for the ETL tool with [React Flow](https://reactflow.dev/), [dagre](https://www.findbestopensource.com/product/dagrejs-dagre), and GRPC.
+* Profiled and optimised Node.js microservices, cutting synchronous code execution in public REST API methods by ~90%; developed a rich interactive UI for the ETL tool with [React Flow](https://reactflow.dev/), [dagre](https://github.com/dagrejs/dagre), and GRPC.
 * Designed and implemented [Box.com](https://www.box.com/) and [Dropbox](https://www.dropbox.com/) connectors for the ETL engine (Go lang); integrated excelize into its XSL processor and upstreamed several [fixes](https://github.com/qax-os/excelize/pulls?q=is%3Apr+is%3Amerged+artiz).
 * Integrated [Threedium](https://threedium.co.uk/) 3D models with a custom React component.
 
@@ -149,7 +149,7 @@ Participated in 20+ projects including NLP and text mining tool Intellexer.
 <div style="display: flex; flex-direction: row; justify-content: space-between;">
 <div>10.2006 - 10.2008<br/><strong>Senior Software Developer</strong></div>
 <div>
-InventionMachine/<a href="https://ihsmarkit.com/">IHS Markit</a>  <i>Minsk, Belarus</i>
+InventionMachine (now <a href="https://www.spglobal.com/">S&amp;P Global</a>)  <i>Minsk, Belarus</i>
 </div>
 </div>
 

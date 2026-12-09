@@ -23,8 +23,9 @@ h2 {
     margin-top: 0;
 }
 
+/* section headings (Side Projects, Experience, ...): 30% larger than text */
 h3 {
-    font-size: 10pt;
+    font-size: 13pt;
     color: #15151a;
     border-bottom: 1px solid #f1b8cf;
     padding-bottom: 2px;
@@ -56,6 +57,12 @@ div[style*="flex"] {
     page-break-after: avoid;
 }
 
+/* pandoc wraps the company/location column in a <p>; its bottom margin made
+   the header row taller and doubled the gap above "Stack" - keep the top one */
+div[style*="flex"] > div > p {
+    margin-bottom: 0;
+}
+
 ul {
     margin-top: 0.2em;
     margin-bottom: 0;
@@ -69,6 +76,7 @@ ul {
 
 /* job title under the name */
 h1 + h3 {
+    font-size: 10pt;
     color: #c00d55;
     border-bottom: 1.5px solid #d6105e;
 }
