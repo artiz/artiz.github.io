@@ -56,6 +56,12 @@ div[style*="flex"] {
     page-break-after: avoid;
 }
 
+/* pandoc wraps the company/location column in a <p>; its bottom margin made
+   the header row taller and doubled the gap above "Stack" - keep the top one */
+div[style*="flex"] > div > p {
+    margin-bottom: 0;
+}
+
 ul {
     margin-top: 0.2em;
     margin-bottom: 0;
