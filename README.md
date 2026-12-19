@@ -26,6 +26,7 @@ Vienna ¤ Austria <br/>
 </div>
 <div class="hide-in-pdf sponsor">
 <a class="sponsor-btn" href="https://buymeacoffee.com/artiz_dev" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9zM16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5v2M12 3.5v2"/></svg><span>Buy me a coffee</span></a>
+<a class="sponsor-btn" href="https://artiz.github.io/az-creative-cv/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M3.5 10.5h6M14.5 10.5h6M12 14.5V21"/></g></svg><span>Drive: 3D CV demo</span></a>
 </div>
 </div>
 
