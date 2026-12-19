@@ -31,11 +31,6 @@ Vienna ¤ Austria <br/>
 
 Principal consultant and hands-on software architect with 20+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Cloud-native AI (Azure AI Foundry, AWS Bedrock, Google Vertex AI) and agent architecture (LLM agents, RAG and custom tools, MCP and A2A, human-in-the-loop workflows, evaluation and observability), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
 
-### Side Projects
-- **[docling.rs](https://github.com/docling-project/docling.rs)** — High-performance Rust reimplementation of Python Docling, adopted into the official Docling project; converts 30+ document formats (PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, audio) into a unified `DoclingDocument` for AI/RAG pipelines. Pure-Rust PDF parser with an ONNX layout/TableFormer/OCR stack, Node.js/TypeScript bindings and LangChain integration.
-- **[KateChat](https://github.com/artiz/kate-chat)** — Self-hosted, multi-provider LLM chat platform (open ChatGPT alternative). React/TypeScript frontend with Node.js and Rust backends; integrates AWS Bedrock, OpenAI, and Yandex AI with RAG (Docling), MCP, in-browser Python (Pyodide), and image generation. GraphQL API, WebSocket subscriptions, PostgreSQL/Redis, Docker.
-- **[AZ Budget](https://github.com/artiz/az-budget)** — Android household-budget app that keeps a yearly Excel workbook in the user's cloud folder (Google Drive, Dropbox) as its database. Flutter app with a Rust core: on-device receipt OCR with docling.rs, bank-statement import via OpenAI structured outputs, and an xlsx patcher that preserves formulas and charts. Available on [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
-
 ### [Experience](FullExperience.md)
 <div style="display: flex; flex-direction: row; justify-content: space-between">
 <div>11.2026 - Current<br/><strong>Freelance Software Architect / AI Engineer</strong></div>
@@ -43,6 +38,10 @@ Principal consultant and hands-on software architect with 20+ years of experienc
 Self-employed (own company)  <i>Vienna, Austria</i>
 </div>
 </div>
+
+**[docling.rs](https://github.com/docling-project/docling.rs)** <span class="badge">Open Source</span>
+
+* High-performance Rust reimplementation of Python Docling, adopted into the official Docling project; converts 30+ document formats (PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, audio) into a unified `DoclingDocument` for AI/RAG pipelines. Pure-Rust PDF parser with an ONNX layout/TableFormer/OCR stack, Node.js/TypeScript bindings and LangChain integration.
 
 **Java Backend Developer & Architect** ¤ *Order management subsystem, e-commerce/logistics* ¤ 11.2026-Current
 
@@ -66,13 +65,11 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 
 **Senior Java Developer/DevOps** ¤ *Unified vehicles data streaming platform* ¤ 06.2024-12.2026
 
-* Designed and implemented the Quarkus platform services — a Management API for schemas, data orders, pipelines and provisioning, and a Deployment Service for Kafka topics, ACLs and identity pools on Confluent — integrated with Schema Registry and the customer's legacy vehicle-data services, with schema validation on ingestion; downstream, **Databricks** consumes the streams as **Apache Iceberg** tables.
-* Owned the Flink layer: pipeline persistence with automatic restart of failed jobs, a Redis-backed rules cache and mass migration tooling for Flink pipelines; monitoring with **Prometheus and Grafana**.
+* Designed and implemented the Quarkus platform services — a Management API for schemas, data orders, pipelines and provisioning, and a Deployment Service for Kafka topics, ACLs and identity pools on Confluent — integrated with Schema Registry and the customer's legacy vehicle-data services, with schema validation on ingestion; downstream, **Databricks** consumes the streams as **Apache Iceberg** tables. Delivered a large share of the ~60 customer-facing API endpoints (about a quarter personally), CI/CD pipelines and Helm charts; 2nd/3rd-level support, TLS certificate handling, migration to TLS 1.2 and preparation for TLS 1.3; mentored junior and mid-level developers.
+* Owned the Flink layer: pipeline persistence with automatic restart of failed jobs, a Redis-backed rules cache and mass migration tooling for Flink pipelines; monitoring with **Prometheus and Grafana**. Migrated to the customer's new Kubernetes platform (**Argo CD/Helm/Cilium/Kyverno**, policies as code) and mass-upgraded Flink jobs to **Flink 2.3** with managed identity.
 * Hardened and scaled the Azure edge at **~1.5B requests/day** with peaks of **~40K req/s**: tuned **Azure API Management** and deployed its **Self-hosted Gateway**, cutting average latency from 21 to 16 ms; mTLS for consumers, in-app JWT validation behind an off/shadow/enforce switch and **managed identity instead of SPN credentials**; **Terraform/Terragrunt** for five environments.
 * Cut gateway load and cost: gated the external authorization check eliminating **~5M redundant calls per 12 h**; diagnosed the API Management capacity ceiling and introduced a shared external Redis cache with a **99% token-cache hit rate**.
-* Migrated to the customer's new Kubernetes platform (**Argo CD/Helm/Cilium/Kyverno**, policies as code) and mass-upgraded Flink jobs to **Flink 2.3** with managed identity.
 * Operations and quality: led root-cause analyses of production incidents and shipped fixes with regression tests; unit and integration tests with **Testcontainers** and **WireMock** behind coverage gates; security-scan compliance (BlackDuck, ORT) and **NIST 8000** security requirements.
-* Delivered a large share of the ~60 customer-facing API endpoints (about a quarter personally), CI/CD pipelines and Helm charts; 2nd/3rd-level support, TLS certificate handling, migration to TLS 1.2 and preparation for TLS 1.3; mentored junior and mid-level developers.
 
 **Solution Architect/AI Engineer** ¤ *Self-service agentic AI platform* ¤ 01.2026-09.2026
 
@@ -141,6 +138,7 @@ Participated in 20+ projects including NLP and text mining tool Intellexer.
 
 *Stack*: Node.js (express), React, Angular, Ext.js, AWS (EC2, ElasticBeanstalk, RDS, CloudFront), MySQL, Redis, MongoDB, .NET (C#/Managed C++), ASP.NET MVC, C++, COM, WinAPI, ActiveMQ, Python.
 
+* **Intellexer public API** — public API for EffectiveSoft's semantic product Intellexer, extending and optimising legacy modules: a full-stack client-server application with a single-page JavaScript client and a REST API, WCF services for semantic processing and API user/settings management, and 20+ demo apps on Bootstrap/backbone.js. *Stack*: .NET 4.5, C# 4.0, WCF, REST, Windows services, WiX, Rhino.Mocks, NUnit, NAnt, DocX, LINQ, Spring, backbone.js, jqGrid, QUnit.
 * **Crowdfunding software** — B2B platform for local businesses integrating the [Dwolla](https://www.dwolla.com/) payments service: web client and admin app architecture, CI (Bitbucket Pipelines, AWS CloudFormation) and a Node.js worker for money transfers, interest charges and financial audit.
 * **Medicine: DICOM/ECG parsing and analysis** — universal ECG data loader replacing per-format implementations (Physionet, EFS, ISHNE, HL7), a canvas-based web client for DICOM images (zoom, WL-transformation, measuring) and an ASP.NET MVC/SignalR clinic personnel sync tool.
 
@@ -177,6 +175,12 @@ Belarusian National Technical University  <i>Minsk, Belarus</i>
 
 Computer-aided modeling system for simulation of real industrial robots and their environment: robot kinematics, collision detection and analytical programming. Taught IT courses at BNTU (Computer Networking Fundamentals, Mathematical Fundamentals of Programming of Robots).
 
+### Side Projects
+- **[KateChat](https://github.com/artiz/kate-chat)** — Self-hosted, multi-provider LLM chat platform (open ChatGPT alternative). React/TypeScript frontend with Node.js and Rust backends; integrates AWS Bedrock, OpenAI, and Yandex AI with RAG (Docling), MCP, in-browser Python (Pyodide), and image generation. GraphQL API, WebSocket subscriptions, PostgreSQL/Redis, Docker.
+- **[AZ Budget](https://github.com/artiz/az-budget)** — Android household-budget app that keeps a yearly Excel workbook in the user's cloud folder (Google Drive, Dropbox) as its database. Flutter app with a Rust core: on-device receipt OCR with docling.rs, bank-statement import via OpenAI structured outputs, and an xlsx patcher that preserves formulas and charts. Available on [Google Play](https://play.google.com/store/apps/details?id=dev.artiz.az_budget).
+- **[AZ CVE Tracker](https://github.com/artiz/az-cve-tracker)** — AI agent on the Microsoft Agent Framework (.NET 10) that matches new cve.org CVEs against the dependencies of your GitHub repositories and proposes fixes as GitHub issues; AWS Bedrock/OpenAI triage with GitHub MCP tools, Telegram bot UI, DynamoDB, ECS Fargate, Terraform.
+- **[TENET](https://github.com/artiz/tenet)** — Ten tenets of minimal, AI-driven development (EN/DE/RU): source code is the only source of truth, one up-to-date README beats dozens of specs, no AI agent touches production infrastructure, and every merge gets human review and testing.
+
 ### Skills
 - **JavaScript Full Stack**: (2002-now) TypeScript, React/redux, Angular (NgRx, Signals), Node.js, Express, Next.js, REST/GraphQL
 - **DevOps**: (2015-now) Docker, Terraform, Kubernetes, AWS, Azure, GCP, Gitlab
@@ -206,9 +210,11 @@ Russian (native) • English (C1, full professional) • German (B2, sufficient 
 
 ### Legal
 
-Citizenship: Belarus • Austrian Red-White-Red Card (Rot-Weiß-Rot – Karte), valid until 07.2027 • permanent residence planned<br/>
-Company: Kustikov Artem, trading as AZ Software, Vienna • GISA: 40135373 • DUNS: 303268513 • WKO member no.: 661295<br/>
-Trade licence (freies Gewerbe): Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik
-
-
-
+<dl class="legal">
+<dt>Citizenship</dt>
+<dd>Belarus • Austrian Red-White-Red Card (Rot-Weiß-Rot – Karte), valid until 07.2027 • permanent residence planned</dd>
+<dt>Company</dt>
+<dd>Kustikov Artem, trading as <strong>AZ Software</strong>, Vienna <span class="legal-ids"><span>GISA 40135373</span> <span>DUNS 303268513</span> <span>WKO no. 661295</span></span></dd>
+<dt>Trade licence</dt>
+<dd>Freies Gewerbe: Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik</dd>
+</dl>
