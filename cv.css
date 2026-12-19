@@ -107,3 +107,43 @@ h3#zertifikate + ul {
     columns: 2;
     column-gap: 1.2em;
 }
+
+/* "Open Source" badge next to a project name */
+.badge {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 7pt;
+    font-weight: bold;
+    color: #fff;
+    background: #d6105e;
+    border-radius: 6pt;
+    padding: 0 5pt;
+    margin-left: 4pt;
+    vertical-align: 1pt;
+}
+
+/* Legal: run-in pink labels (no colon: pandoc puts line breaks inside <dt>,
+   so a ::after colon would render as "Label :"), one line per row, registry numbers as small boxes */
+dl.legal {
+    margin: 0.2em 0 0;
+}
+dl.legal dt {
+    display: inline;
+    font-weight: bold;
+    color: #c00d55;
+    margin-right: 2pt;
+}
+dl.legal dd {
+    display: inline;
+    margin: 0;
+}
+dl.legal dd::after {
+    content: "\A";
+    white-space: pre;
+}
+.legal-ids span {
+    border: 1px solid #f1b8cf;
+    border-radius: 3pt;
+    padding: 0 3pt;
+    margin-left: 3pt;
+    white-space: nowrap;
+}
