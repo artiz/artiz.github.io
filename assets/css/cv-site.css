@@ -231,7 +231,7 @@ h4 { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: 
   color: var(--accent-text);
   margin: 0 0 28px;
 }
-.hero > p { font-size: 1.08rem; color: var(--text-2); max-width: 78ch; }
+.hero > p { font-size: 1.08rem; color: var(--text-2); }
 .hero > p:first-of-type { margin-top: 24px; }
 
 /* photo + contact block written as inline-styled flex divs in the Markdown */
