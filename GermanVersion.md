@@ -39,7 +39,7 @@ Selbstständig (eigenes Unternehmen)  <i>Wien, Österreich</i>
 </div>
 </div>
 
-**[docling.rs](https://github.com/docling-project/docling.rs)** <span class="badge">Open Source</span>
+**[docling.rs](https://github.com/docling-project/docling.rs)** <span class="badge">Open Source</span> ¤ 06.2026-Heute
 
 * Performante Rust-Neuimplementierung von Python Docling, aufgenommen in das offizielle Docling-Projekt, die über 30 Dokumentformate (PDF, DOCX, PPTX, XLSX, HTML, EPUB, Bilder, Audio) in eine einheitliche `DoclingDocument`-Struktur für KI/RAG-Pipelines umwandelt. Reiner Rust-PDF-Parser mit ONNX-Layout/TableFormer/OCR-Stack sowie Node.js/TypeScript-Bindings und LangChain-Integration.
 
@@ -48,7 +48,7 @@ Selbstständig (eigenes Unternehmen)  <i>Wien, Österreich</i>
 * Festpreis-Unterauftrag: Architektur und Umsetzung eines Auftragsmanagement-Subsystems, das Bezugsquelle, Lieferzusage und Fulfillment-Kosten bestimmt — Java 21 ohne Spring Boot, PostgreSQL, Kafka mit Transactional Outbox, Redis, idempotente Verarbeitung und Durable Timers, OpenAPI/AsyncAPI-Verträge mit Nachbarsystemen, JUnit 5 und Testcontainers; KI-gestützte Umsetzung mit Claude Code.
 * Angebotskalkulation und Bewertung optimaler Routen: ein Algorithmus mit dynamischer Programmierung ermittelt aus ~25 Mio. Angeboten die 3 besten Fulfillment-Optionen in 50 ms.
 
-**ML Engineer** ¤ *[Wettbewerb Zeitreihenprognose](https://wundernn.io/connectome)*
+**ML Engineer** ¤ *[Wettbewerb Zeitreihenprognose](https://wundernn.io/connectome)* ¤ 11.2026
 
 * GRU-Sequenzmodell in PyTorch auf ~250 Mio. Zeilen Orderbuch-Daten, zustandsbehaftete zeilenweise Inferenz; Finale Platz 75 von 1.448.
 

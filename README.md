@@ -40,7 +40,7 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 </div>
 </div>
 
-**[docling.rs](https://github.com/docling-project/docling.rs)** <span class="badge">Open Source</span>
+**[docling.rs](https://github.com/docling-project/docling.rs)** <span class="badge">Open Source</span> ¤ 06.2026-Current
 
 * High-performance Rust reimplementation of Python Docling, adopted into the official Docling project; converts 30+ document formats (PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, audio) into a unified `DoclingDocument` for AI/RAG pipelines. Pure-Rust PDF parser with an ONNX layout/TableFormer/OCR stack, Node.js/TypeScript bindings and LangChain integration.
 
@@ -49,7 +49,7 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 * Fixed-price subcontract: architecture and implementation of an order management subsystem that decides sourcing, delivery promises and fulfilment cost — Java 21 without Spring Boot, PostgreSQL, Kafka with transactional outbox, Redis, idempotent processing and durable timers, OpenAPI/AsyncAPI contracts with adjacent systems, JUnit 5 and Testcontainers; AI-assisted delivery with Claude Code.
 * Quote calculation and optimal route evaluation: a dynamic-programming algorithm returns the 3 best fulfilment options out of ~25M offers within 50 ms.
 
-**ML Engineer** ¤ *[Time-series prediction challenge](https://wundernn.io/connectome)*
+**ML Engineer** ¤ *[Time-series prediction challenge](https://wundernn.io/connectome)* ¤ 11.2026
 
 * GRU sequence model in PyTorch on ~250M rows of order-book data, stateful row-by-row inference; finals rank 75 of 1,448.
 
