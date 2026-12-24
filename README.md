@@ -30,7 +30,7 @@ Vienna ¤ Austria <br/>
 </div>
 </div>
 
-Principal consultant and hands-on software architect with 20+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Cloud-native AI (Azure AI Foundry, AWS Bedrock, Google Vertex AI) and agent architecture (LLM agents, RAG and custom tools, MCP and A2A, human-in-the-loop workflows, evaluation and observability), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
+Principal consultant and hands-on software architect with 20+ years of experience designing and delivering scalable, cloud-native systems end to end. I lead architecture and engineering across **AI/LLM-powered applications**, **distributed event-driven platforms**, and **full-stack web products**, translating business goals into resilient, well-governed solutions. Core focus areas: Cloud-native AI (Azure AI Foundry, AWS Bedrock, Google Vertex AI) and agent architecture (LLM agents, RAG and custom tools, MCP and A2A, human-in-the-loop workflows, evaluation and observability), document AI and training of own models (PyTorch, LoRA/QLoRA, ONNX), enterprise solution and microservices architecture, infrastructure as code and platform engineering (Terraform, Kubernetes, CI/CD, managed identity and RBAC), cloud infrastructure (Azure, AWS, GCP), and real-time data streaming (Kafka, Flink). I pair technical leadership with deep delivery experience — mentoring teams, driving engineering best practices, and shipping production systems that scale.
 
 ### [Experience](FullExperience.md)
 <div style="display: flex; flex-direction: row; justify-content: space-between">
@@ -51,7 +51,7 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 
 **ML Engineer** ¤ *[Time-series prediction challenge](https://wundernn.io/connectome)* ¤ 11.2026
 
-* GRU sequence model in PyTorch on ~250M rows of order-book data, stateful row-by-row inference; finals rank 75 of 1,448.
+* GRU sequence model in **PyTorch** on ~250M rows of order-book data, trained on GPU with a **WSD** schedule and a weighted-Pearson loss, a mask model (AUC 0.90) weighting scored-like rows, distillation and a branch "soup"; exported to **ONNX** for stateful row-by-row inference on 1 vCPU within ~91 µs/row; finals rank 75 of 1,448.
 
 ---
 
@@ -91,6 +91,7 @@ Self-employed (own company)  <i>Vienna, Austria</i>
 **AI/ML Engineer** ¤ *LLM-as-a-Judge chatbot quality assessor* ¤ 04.2026-06.2026
 
 * Built an LLM-as-a-Judge quality layer for customer-facing chatbots: every conversation turn is traced to Langfuse and scored asynchronously by an AWS Bedrock LLM judge combined with coded metrics, surfacing 9 live quality scores (quality, cost, escalation risk) — **LLM evaluation and observability** designed to plug into any chatbot.
+* Explored cheaper self-hosted judges: **LoRA** fine-tuning of BERT and of a quantized Qwen (**QLoRA**).
 
 **Senior DevOps/FullStack** ¤ *Web-client for artificial intelligence chatbot system* ¤ 01.2025-12.2025
 
@@ -139,7 +140,7 @@ Participated in 20+ projects including NLP and text mining tool Intellexer.
 
 *Stack*: Node.js (express), React, Angular, Ext.js, AWS (EC2, ElasticBeanstalk, RDS, CloudFront), MySQL, Redis, MongoDB, .NET (C#/Managed C++), ASP.NET MVC, C++, COM, WinAPI, ActiveMQ, Python.
 
-* **Intellexer public API** — public API for EffectiveSoft's semantic product Intellexer, extending and optimising legacy modules: a full-stack client-server application with a single-page JavaScript client and a REST API, WCF services for semantic processing and API user/settings management, and 20+ demo apps on Bootstrap/backbone.js. *Stack*: .NET 4.5, C# 4.0, WCF, REST, Windows services, WiX, Rhino.Mocks, NUnit, NAnt, DocX, LINQ, Spring, backbone.js, jqGrid, QUnit.
+* **Intellexer public API** — public API for EffectiveSoft's semantic product Intellexer, extending and optimising legacy modules: a full-stack client-server application with a single-page JavaScript client and a REST API, WCF services for semantic processing and API user/settings management, and 20+ demo apps on Bootstrap/backbone.js. *Stack*: .NET 4.5, C# 4.0, WCF, REST, WiX, Rhino.Mocks, NUnit, NAnt, DocX, LINQ, Spring, backbone.js, jqGrid, QUnit.
 * **Crowdfunding software** — B2B platform for local businesses integrating the [Dwolla](https://www.dwolla.com/) payments service: web client and admin app architecture, CI (Bitbucket Pipelines, AWS CloudFormation) and a Node.js worker for money transfers, interest charges and financial audit.
 * **Medicine: DICOM/ECG parsing and analysis** — universal ECG data loader replacing per-format implementations (Physionet, EFS, ISHNE, HL7), a canvas-based web client for DICOM images (zoom, WL-transformation, measuring) and an ASP.NET MVC/SignalR clinic personnel sync tool.
 
@@ -185,9 +186,9 @@ Computer-aided modeling system for simulation of real industrial robots and thei
 ### Skills
 - **JavaScript Full Stack**: (2002-now) TypeScript, React/redux, Angular (NgRx, Signals), Node.js, Express, Next.js, REST/GraphQL
 - **DevOps**: (2015-now) Docker, Terraform, Kubernetes, AWS, Azure, GCP, Gitlab
-- **AI/LLM**: Azure OpenAI, Azure AI Foundry, AWS Bedrock, PydanticAI, LangChain, LangGraph, Microsoft Agent Framework, MCP, A2A, RAG, LLM-as-a-Judge, Langfuse, LoRA fine-tuning, n8n
+- **AI/LLM**: Azure OpenAI, Azure AI Foundry, AWS Bedrock, PydanticAI, LangChain, LangGraph, Microsoft Agent Framework, MCP, A2A, RAG, LLM-as-a-Judge, Langfuse, LoRA/QLoRA (BERT, Qwen), PyTorch, ONNX, document vision (OCR, layout models), n8n
 - **Python**: (2008-now) Django, Flask, Werkzeug, FastAPI, SQLAlchemy, Celery, NumPy, Pandas, Pytorch, scikit-learn
-- **Java**: (2004-now, 10+ years in total, continuously since 2022) Java 1.3/21, JBoss, Tomcat, Spring Framework, Spring Boot, Quarkus, Gradle
+- **Java**: (2004-now, 10+ years, continuously since 2022) Java 1.3/21, JBoss, Tomcat, Spring Framework, Spring Boot, Quarkus, Gradle
 - **.NET/C#**: (2002-2018, again in 2026) ASP.NET MVC, Web API, SignalR; .NET 10 with Microsoft Agent Framework
 - Performed 500+ technical interviews in JavaScript, DevOps, Java, .NET, and Golang
 

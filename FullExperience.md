@@ -56,9 +56,12 @@ Stack: Java 21 (no Spring Boot), PostgreSQL, Kafka, Redis, OpenAPI/AsyncAPI, JUn
 
 📊 *[Time-series prediction challenge](https://wundernn.io/connectome) – ML Engineer*
 
-Stack: Python, PyTorch, Parquet
+Stack: Python, PyTorch, ONNX Runtime, Parquet, GPU training
 
-* GRU sequence model on ~250M rows of order-book data with stateful row-by-row inference; finals rank 75 of 1,448.
+* GRU sequence model on ~250M rows of order-book data: batches of 32 complete sequences fed in 2,000-step chunks with the hidden state carried between chunks, the same zero-state, single-pass regime as the scoring platform; warm-up steps update the state but stay out of the loss.
+* Loss of 1 − weighted Pearson + 0.1 × weighted MSE on clipped targets (the competition metric per batch); AdamW with a warmup-stable-decay (WSD) learning-rate schedule, gradient clipping and fixed seeds; an MLP mask model (AUC 0.90) weights rows by their probability of being scored, because the scoring mask is far from random.
+* Checkpoint selection on a fixed train holdout plus validation; distillation from a larger teacher and a branch "soup" that folds several branches trained from one base into a single model; resumable runs and queue scripts that pick up after a reboot.
+* Exported to ONNX and benchmarked against the platform budget of ~91 µs/row on 1 vCPU (43–76 µs/row for the GRU configs) with stateful row-by-row inference; finals rank 75 of 1,448.
 
 ### 08.2022 - 12.2026
 
@@ -152,6 +155,7 @@ Stack: TypeScript, Next.js (App Router), React, ReactFlow, Tailwind CSS, Redux, 
 🧠 *GenAI demonstrators for sales and offer processes – AI/ML Engineer*
 
 * Built an LLM-as-a-Judge quality layer for customer-facing chatbots: every conversation turn is traced to Langfuse and scored asynchronously by an AWS Bedrock LLM judge combined with coded metrics, surfacing 9 live quality scores (quality, cost, escalation risk) — designed to plug into any chatbot.
+* Explored cheaper self-hosted judges: LoRA fine-tuning of a BERT classifier and of a quantized Qwen model (QLoRA) as alternatives to the Bedrock judge.
 
 🤖 *Web-client for artificial intelligence chatbot system*
 
