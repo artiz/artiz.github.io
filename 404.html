@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Artem Kustikov</title>
+<script>
+  // GitHub Pages cannot redirect files, so old links to the PDFs arrive here.
+  const moved = {
+    "/Artem_Kustikov_CV.pdf": "cv/Artem_Kustikov_CV.pdf",
+    "/Artem_Kustikov_CV_DE.pdf": "cv/Artem_Kustikov_CV_DE.pdf",
+    "/assets/MCSA_Web_Applications.pdf": "assets/cv/MCSA_Web_Applications.pdf",
+    "/README.html": "cv/",
+  };
+  location.replace("https://azsw.dev/" + (moved[location.pathname] ?? ""));
+</script>
+<p>This site has moved to <a href="https://azsw.dev/">https://azsw.dev/</a></p>
+</html>
